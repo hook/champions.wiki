@@ -97,3 +97,7 @@
 | 📌 | Spider-Man (Symbiote) | 4 | Storm | Friends | 3 |
 | 📌 | Spider-Man (Symbiote) | 4 | Electro | Enemies | 3 |
 | 📌 | Spider-Man (Symbiote) | 4 | Agent Venom | Family | 3 |
+| 📌 | Spider-Man (Classic) | 4 | Captain America | Friends | 3 |
+| 📌 | Spider-Man (Classic) | 4 | Electro | Enemies | 3 |
+| 📌 | Spider-Man (Classic) | 4 | Wolverine | Friends (2) | 2 |
+| 📌 | Spider-Man (Classic) | 4 | Hawkeye | Friends (3) | 2 |
