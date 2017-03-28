@@ -24,7 +24,9 @@
 | ❌ | Phoenix | | | | |
 | ❌ | Ronan | | | | |
 | ❌ | Spiderman (Black) | | | | |
-| ❌ | Superior Ironman | | | | |
+| 📌 | Superior Iron Man | 4 | Captain America | Enemies | 3 |
+| 📌 | Superior Iron Man | 4 | Thor | Teammates | 3 |
+| 📌 | Superior Iron Man | 4 | Daredevil (Classic) | Rivals | 3 |
 | ❌ | Thanos | | | | |
 | ❌ | Thor | | | | |
 | ❌ | Venom | | | | |
