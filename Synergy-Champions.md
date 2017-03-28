@@ -33,3 +33,6 @@
 | ✅ | Hood | 4 | Dormammu| Dark Empowerment| 3 |
 | ✅ | Dormammu | 4 | Hood| Inseperable| 3 |
 | ❌ | Dormammu | 4 | Guillotine | Inseperable| 3 |
+| 📌 | Karnak | 4 | Magneto | Enemies | 3 |
+| 📌 | Karnak | 4 | Blackbolt | Family | 3 |
+| 📌 | Karnak | 4 | Beast, Captain Marvel, Ms. Marvel | Teammates | 3 |
