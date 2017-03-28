@@ -82,3 +82,17 @@
 | 📌 | Magneto (Marvel Now) | 4 | Black Bolt | Nemesis | 3 |
 | 📌 | Magneto (Marvel Now) | 4 | Cyclops (New Xavier School), Magik | Teammates | 3 |
 | 📌 | Magneto (Marvel Now) | 4 | Wolverine | Rivals | 3 |
+| 📌 | Gamora | 4 | Star-Lord, She-Hulk | Friends | 3 |
+| 📌 | Gamora | 4 | Agent Venom | Teammates | 3 |
+| 📌 | Gamora | 4 | Drax | Rivals | 3 |
+| 📌 | Wolverine (X-23) | 4 | Wolverine, Old Man Logan | Family | 3 |
+| 📌 | Wolverine (X-23) | 4 | Agent Venom, Red Hulk | Teammates | 3 |
+| 📌 | Dr. Strange | 4 | Thor, Wolverine (X-23), Spider-Man (Classic) | Friends | 3 |
+| 📌 | Dr. Strange | 4 | Scarlet Witch, Black Bolt | Teammates | 3 |
+| 📌 | Scarlet Witch | 4 | Captain Marvel, Ms. Marvel | Friends | 3 |
+| 📌 | Scarlet Witch | 4 | Phoenix | Enemies | 3 |
+| 📌 | Scarlet Witch | 4 | Vision | Romance | 3 |
+| 📌 | Scarlet Witch | 4 | Ant-Man | Teammates | 3 |
+| 📌 | Yellowjacket | 4 | Superior Iron Man | Idol | 3 |
+| 📌 | Yellowjacket | 4 | Ant-Man | Nemesis | 3 |
+| 📌 | Yellowjacket | 4 | Ultron, Joe Fixit | Rivals | 3 |
