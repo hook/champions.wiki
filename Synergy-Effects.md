@@ -3,6 +3,8 @@
 | Cosmic Supremacy | 1 | Cosmic | Gain +{} duration for all Fury, Precision and Armor Up buffs. | 20% |
 | Cosmic Supremacy | 2 | | | 25% |
 | Cosmic Supremacy | 3 | | | 25% |
+| Enemies | 3 | All | Gain +{} Critical Rating | 155 |
+| Family | 3 | All | Gain +{}% Health | 6 |
 | Friends | 1 | All | Gain +{} Armor Rating | 70 |
 | Friends | 2 | | | 95 |
 | Friends | 3 | | | 130 |
@@ -10,3 +12,4 @@
 | Nemesis | 2 | | | 5 |
 | Rivals | 2 | All | Gain +{} Critical Damage Rating | 90 |
 | Rivals | 3 | | | 115 |
+| Teammates | 3 | All | Gain {}% Perfect Block Chance | 5 |
