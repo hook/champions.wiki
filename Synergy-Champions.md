@@ -48,3 +48,6 @@
 | 📌 | Black Widow | 4 | Captain Marvel, Ms. Marvel | Friends | 3 |
 | 📌 | Black Widow | 4 | Winter Soldier, Hawkeye | Romance | 3 |
 | 📌 | Black Widow | 4 | Hulk, Hulkbuster | Avengers | 3 |
+| 📌 | Ultron | 4 | Scarlet Witch | Friends | 3 |
+| 📌 | Ultron | 4 | Black Widow | Enemies | 3 |
+| 📌 | Ultron | 4 | Iron Man, Superior Iron Man | Family | 3 |
