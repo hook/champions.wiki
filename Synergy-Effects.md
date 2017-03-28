@@ -5,6 +5,7 @@
 | Cosmic Supremacy | 2 | | | 25% |
 | Cosmic Supremacy | 3 | | | 25% |
 | Enemies | 3 | All | Gain +{} Critical Rating | 155 |
+| Family | 2 | All | Gain +{}% Health | 5 |
 | Family | 3 | All | Gain +{}% Health | 6 |
 | Friends | 1 | All | Gain +{} Armor Rating | 70 |
 | Friends | 2 | | | 95 |
