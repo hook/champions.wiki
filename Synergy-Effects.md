@@ -11,6 +11,7 @@
 | Friends | 2 | | | 95 |
 | Friends | 3 | | | 130 |
 | Heroes for Hire | 3 | All | Gain +{} Block Proficiency and Physical Resistance | 85 |
+| Idol | 3 | All | Gain +{}% Health and Attack | 4 |
 | Nemesis | 1 | All | Gain +{}% Attack | 4 |
 | Nemesis | 2 | | | 5 |
 | Rivals | 2 | All | Gain +{} Critical Damage Rating | 90 |
