@@ -96,3 +96,6 @@
 | 📌 | Yellowjacket | 4 | Superior Iron Man | Idol | 3 |
 | 📌 | Yellowjacket | 4 | Ant-Man | Nemesis | 3 |
 | 📌 | Yellowjacket | 4 | Ultron, Joe Fixit | Rivals | 3 |
+| 📌 | Spider-Man (Symbiote) | 4 | Storm | Friends | 3 |
+| 📌 | Spider-Man (Symbiote) | 4 | Electro | Enemies | 3 |
+| 📌 | Spider-Man (Symbiote) | 4 | Agent Venom | Family | 3 |
