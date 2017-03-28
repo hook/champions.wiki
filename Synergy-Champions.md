@@ -55,3 +55,7 @@
 | 📌 | Quake | 4 | Hawkeye | S.H.I.E.L.D Agents | 3 |
 | 📌 | Quake | 4 | Black Widow | S.H.I.E.L.D Clearance | 3 |
 | 📌 | Quake | 4 | Karnak, Black Bolt | Rivals | 3 |
+| 📌 | Electro | 4 | Rhino | Friends | 3 |
+| 📌 | Electro | 4 | Spider-Man (Miles Morales) | Enemies | 3 |
+| 📌 | Electro | 4 | Spider-Man (Classic) | Nemesis | 2 |
+| 📌 | Electro | 4 | Venom | Teammates | 3 |
