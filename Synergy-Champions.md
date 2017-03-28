@@ -30,3 +30,4 @@
 | ❌ | Venom | | | | |
 | ❌ | Venompool | | | | |
 | ❌ | Civil Warrior | | | | |
+| ✅ | Hood | 4 | Dormammu| Dark Empowerment| 3 |
