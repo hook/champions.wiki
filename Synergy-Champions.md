@@ -51,3 +51,7 @@
 | 📌 | Ultron | 4 | Scarlet Witch | Friends | 3 |
 | 📌 | Ultron | 4 | Black Widow | Enemies | 3 |
 | 📌 | Ultron | 4 | Iron Man, Superior Iron Man | Family | 3 |
+| 📌 | Quake | 4 | Iron Patriot, Crossbones | Enemies | 3 |
+| 📌 | Quake | 4 | Hawkeye | S.H.I.E.L.D Agents | 3 |
+| 📌 | Quake | 4 | Black Widow | S.H.I.E.L.D Clearance | 3 |
+| 📌 | Quake | 4 | Karnak, Black Bolt | Rivals | 3 |
