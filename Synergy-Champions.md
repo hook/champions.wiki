@@ -28,7 +28,8 @@
 | 📌 | Superior Iron Man | 4 | Thor | Teammates | 3 |
 | 📌 | Superior Iron Man | 4 | Daredevil (Classic) | Rivals | 3 |
 | ❌ | Thanos | | | | |
-| ❌ | Thor | | | | |
+| 📌 | Thor | 4 | Dr. Strange, Iron Man| Friends | 3 |
+| 📌 | Thor | 4 | Juggernaut | Enemies | 3 |
 | ❌ | Venom | | | | |
 | ❌ | Venompool | | | | |
 | ❌ | Civil Warrior | | | | |
@@ -59,3 +60,7 @@
 | 📌 | Electro | 4 | Spider-Man (Miles Morales) | Enemies | 3 |
 | 📌 | Electro | 4 | Spider-Man (Classic) | Nemesis | 2 |
 | 📌 | Electro | 4 | Venom | Teammates | 3 |
+| 📌 | Magik | 4 | Storm | Friends | 3 |
+| 📌 | Magik | 4 | Juggernaut | Enemies | 3 |
+| 📌 | Magik | 4 | Colossus, Unstoppable Juggernaut | Family | 2 |
+| 📌 | Magik | 4 | Cyclops (New Xavier School), Guillotine | Teammates | 3 |
