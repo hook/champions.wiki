@@ -1,4 +1,6 @@
-
+ -  `Status`: Use ✅ for complete (_I will do this when the app updates_), 📌 for ready to update, or ❌ for wrong
+ -  `Champion(s) to` & `Synergy`: For duplicate values for the same team, please leave blank.
+ -  `Synergy` & `Rank`: All synergy types/values reference [Synergy Effects](./Synergy-Effects)
 
 | Status | Champion | Stars | Champion(s) to | Synergy | Rank|
 |:---:|---|:---:|---|---|:---:|
@@ -12,6 +14,19 @@
 | ✅ | Blackbolt | 4 | | | 2 |
 | ✅ | Blackbolt | 3 | Hulk | Rivals | 2 |
 | ✅ | Blackbolt | 4 | | | 3 |
-
- -  Use ✅ or ❌ for `Status`
- -  All synergy types/values are references to the [Synergy Effects](./Synergy Effects) page.
+| ❌ | Captain Marvel | | | | |
+| ❌ | Drax | | | | |
+| ❌ | Gamora | | | | |
+| ❌ | Groot | | | | |
+| ❌ | Hyperion | | | | |
+| ❌ | Kamala Khan | | | | |
+| ❌ | Miss Marvel | | | | |
+| ❌ | Phoenix | | | | |
+| ❌ | Ronan | | | | |
+| ❌ | Spiderman (Black) | | | | |
+| ❌ | Superior Ironman | | | | |
+| ❌ | Thanos | | | | |
+| ❌ | Thor | | | | |
+| ❌ | Venom | | | | |
+| ❌ | Venompool | | | | |
+| ❌ | Civil Warrior | | | | |
