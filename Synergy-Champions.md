@@ -31,3 +31,5 @@
 | ❌ | Venompool | | | | |
 | ❌ | Civil Warrior | | | | |
 | ✅ | Hood | 4 | Dormammu| Dark Empowerment| 3 |
+| ✅ | Dormammu | 4 | Hood| Inseperable| 3 |
+| ✅ | Dormammu | 4 | Guillotine | Inseperable| 3 |
