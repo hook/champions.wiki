@@ -39,3 +39,10 @@
 | 📌 | Rhino | 4 | Abomination, Punisher | Friends | 3 |
 | 📌 | Rhino | 4 | Spider-Man (Classic), Spider-Gwen | Enemies | 3 |
 | 📌 | Rhino | 4 | Electro | Teammates | 3 |
+| 📌 | Dr. Voodoo | 4 | Winter Soldier | Friends | 3 |
+| 📌 | Dr. Voodoo | 4 | Guillotine | Enemies | 3 |
+| 📌 | Dr. Voodoo | 4 | Rogue | Teammates | 3 |
+| 📌 | Dr. Voodoo | 4 | Dr. Strange | Rivals | 3 |
+| 📌 | Black Widow | 4 | Captain Marvel, Ms. Marvel | Friends | 3 |
+| 📌 | Black Widow | 4 | Winter Soldier, Hawkeye | Romance | 3 |
+| 📌 | Black Widow | 4 | Hulk, Hulkbuster | Avengers | 3 |
