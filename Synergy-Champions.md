@@ -21,7 +21,7 @@
 | ❌ | Kamala Khan | | | | |
 | ❌ | Miss Marvel | | | | |
 | ❌ | Phoenix | | | | |
-| ❌ | Ronan | | | | |
+| 📌 | Ronan | 5 | Iron Man, Hulk | Enemies | 3 |
 | 📌 | Superior Iron Man | 4 | Captain America | Enemies | 3 |
 | 📌 | Superior Iron Man | 4 | Thor | Teammates | 3 |
 | 📌 | Superior Iron Man | 4 | Daredevil (Classic) | Rivals | 3 |
@@ -119,3 +119,7 @@
 | 📌 | Black Panther | 4 | Deadpool | Enemies | 2 |
 | 📌 | Black Panther | 4 | Storm | Romance | 3 |
 | 📌 | Black Panther | 4 | Iron Fist, Iron Fist (Immortal) | Rivals | 3 |
+| 📌 | Unstoppable Colossus | 4 | Wolverine, Old Man Logan | Friends | 3 |
+| 📌 | Unstoppable Colossus | 4 | Magik | Family | 3 |
+| 📌 | Unstoppable Colossus | 4 | Cyclops (New Xavier School) | Teammates | 5 |
+| 📌 | Unstoppable Colossus | 4 | Juggernaut | Rivals | 3 |
