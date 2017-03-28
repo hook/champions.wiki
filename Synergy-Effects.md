@@ -10,6 +10,8 @@
 | Friends | 1 | All | Gain +{} Armor Rating | 70 |
 | Friends | 2 | | | 95 |
 | Friends | 3 | | | 130 |
+| Friends (2) | 2 | All | Gain +{}% Health | 5 |
+| Friends (3) | 2 | All | Gain +{}% Attack | 5 |
 | Heroes for Hire | 3 | All | Gain +{} Block Proficiency and Physical Resistance | 85 |
 | Idol | 3 | All | Gain +{}% Health and Attack | 4 |
 | Nemesis | 1 | All | Gain +{}% Attack | 4 |
