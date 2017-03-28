@@ -1,5 +1,6 @@
 | Synergy | Rank | Champions | Effect | Amount |
 |---|---|---|---|---|
+| Avengers | 3 | All | Gain {}% chance to Stun with each Special Attack | 25 |
 | Cosmic Supremacy | 1 | Cosmic | Gain +{} duration for all Fury, Precision and Armor Up buffs. | 20% |
 | Cosmic Supremacy | 2 | | | 25% |
 | Cosmic Supremacy | 3 | | | 25% |
@@ -12,4 +13,5 @@
 | Nemesis | 2 | | | 5 |
 | Rivals | 2 | All | Gain +{} Critical Damage Rating | 90 |
 | Rivals | 3 | | | 115 |
+| Romance | 3 | All | Gain {}% Power Gain | 5 |
 | Teammates | 3 | All | Gain {}% Perfect Block Chance | 5 |
