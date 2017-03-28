@@ -36,3 +36,6 @@
 | 📌 | Karnak | 4 | Magneto | Enemies | 3 |
 | 📌 | Karnak | 4 | Blackbolt | Family | 3 |
 | 📌 | Karnak | 4 | Beast, Captain Marvel, Ms. Marvel | Teammates | 3 |
+| 📌 | Rhino | 4 | Abomination, Punisher | Friends | 3 |
+| 📌 | Rhino | 4 | Spider-Man (Classic), Spider-Gwen | Enemies | 3 |
+| 📌 | Rhino | 4 | Electro | Teammates | 3 |
