@@ -61,11 +61,24 @@
 | 📌 | Electro | 4 | Spider-Man (Classic) | Nemesis | 2 |
 | 📌 | Electro | 4 | Venom | Teammates | 3 |
 | 📌 | Magik | 4 | Storm | Friends | 3 |
+| 📌 | Magik | 5 | | | |
 | 📌 | Magik | 4 | Juggernaut | Enemies | 3 |
-| 📌 | Magik | 4 | Colossus, Unstoppable Juggernaut | Family | 2 |
+| 📌 | Magik | 5 | | | |
+| 📌 | Magik | 4 | Colossus, Unstoppable Colossus| Family | 2 |
+| 📌 | Magik | 5 | | | |
 | 📌 | Magik | 4 | Cyclops (New Xavier School), Guillotine | Teammates | 3 |
+| 📌 | Magik | 5 | | | |
 | 📌 | Vision | 4 | Magneto | Enemies | 3 |
 | 📌 | Vision | 4 | Scarlet Witch | Romance | 3 |
 | 📌 | Vision | 4 | Iron Man | Teammates | 3 |
 | 📌 | Iron Fist | 4 | Luke Cage, She-Hulk | Heroes for Hire | 3 |
 | 📌 | Iron Fist | 4 | Dr. Strange, Black Panther, Wolverine | Friends | 3 |
+| 📌 | Crossbones | 4 | Captain America, Captain America (WWII), Falcon | Enemies | 3 |
+| 📌 | Crossbones | 4 | Winter Soldier, Black Widow | Rivals | 3 |
+| 📌 | Guillotine | 4 | Black Panther | Friends | 3 |
+| 📌 | Guillotine | 4 | Venom | Nemesis | 3 |
+| 📌 | Guillotine | 4 | Captain America (WWII) | Teammates | 3 |
+| 📌 | Guillotine | 4 | Magik | Rivals | 3 |
+| 📌 | Magneto (Marvel Now) | 4 | Black Bolt | Nemesis | 3 |
+| 📌 | Magneto (Marvel Now) | 4 | Cyclops (New Xavier School), Magik | Teammates | 3 |
+| 📌 | Magneto (Marvel Now) | 4 | Wolverine | Rivals | 3 |
