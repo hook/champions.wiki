@@ -101,3 +101,21 @@
 | 📌 | Spider-Man (Classic) | 4 | Electro | Enemies | 3 |
 | 📌 | Spider-Man (Classic) | 4 | Wolverine | Friends (2) | 2 |
 | 📌 | Spider-Man (Classic) | 4 | Hawkeye | Friends (3) | 2 |
+| 📌 | Colossus | 4 | Wolverine, Old Man Logan | Friends | 3 |
+| 📌 | Colossus | 4 | Juggernaut | Enemies | 3 |
+| 📌 | Colossus | 4 | Magik | Family | 2 |
+| 📌 | Vision (Age of Ultron) | 4 | Scarlet Witch | Enemies | 3 |
+| 📌 | Vision (Age of Ultron) | 4 | Ultron | Nemesis | 3 |
+| 📌 | Vision (Age of Ultron) | 4 | Iron Man | Family | 3 |
+| 📌 | Hulkbuster | 5 | Ultron | Enemies | 3 |
+| 📌 | Hulkbuster | 5 | Iron Man | Family | 2 |
+| 📌 | Hulkbuster | 5 | Superior Iron Man | Family | 3 |
+| 📌 | Hulkbuster | 5 | Hulk, Yellowjacket | Rivals | 3 |
+| 📌 | Iron Man | 4 | Captain America | Friends | 3 |
+| 📌 | Iron Man | 4 | Ultron | Enemies | 3 |
+| 📌 | Iron Man | 4 | Thor, War Machine, Thor (Jane Foster) | Teammates | 3 |
+| 📌 | Juggernaut | 4 | Colossus, Unstoppable Colossus, Hulk | Enemies | 3 |
+| 📌 | Juggernaut | 4 | Dr. Strange | Nemesis | 2 |
+| 📌 | Black Panther | 4 | Deadpool | Enemies | 2 |
+| 📌 | Black Panther | 4 | Storm | Romance | 3 |
+| 📌 | Black Panther | 4 | Iron Fist, Iron Fist (Immortal) | Rivals | 3 |
