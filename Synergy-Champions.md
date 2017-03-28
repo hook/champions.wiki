@@ -16,14 +16,12 @@
 | ✅ | Blackbolt | 4 | | | 3 |
 | ❌ | Captain Marvel | | | | |
 | ❌ | Drax | | | | |
-| ❌ | Gamora | | | | |
 | ❌ | Groot | | | | |
 | ❌ | Hyperion | | | | |
 | ❌ | Kamala Khan | | | | |
 | ❌ | Miss Marvel | | | | |
 | ❌ | Phoenix | | | | |
 | ❌ | Ronan | | | | |
-| ❌ | Spiderman (Black) | | | | |
 | 📌 | Superior Iron Man | 4 | Captain America | Enemies | 3 |
 | 📌 | Superior Iron Man | 4 | Thor | Teammates | 3 |
 | 📌 | Superior Iron Man | 4 | Daredevil (Classic) | Rivals | 3 |
