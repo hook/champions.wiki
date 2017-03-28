@@ -14,4 +14,6 @@
 | Rivals | 2 | All | Gain +{} Critical Damage Rating | 90 |
 | Rivals | 3 | | | 115 |
 | Romance | 3 | All | Gain {}% Power Gain | 5 |
+| S.H.I.E.L.D Agents | 3 | All | Gain +{}% Ability Accuracy | 15 |
+| S.H.I.E.L.D Agents | 3 | All | Quake and Black Widow gain +{}% Ability Accuracy, Duration, and Potency | 15 |
 | Teammates | 3 | All | Gain {}% Perfect Block Chance | 5 |
