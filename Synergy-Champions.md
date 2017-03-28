@@ -64,3 +64,8 @@
 | 📌 | Magik | 4 | Juggernaut | Enemies | 3 |
 | 📌 | Magik | 4 | Colossus, Unstoppable Juggernaut | Family | 2 |
 | 📌 | Magik | 4 | Cyclops (New Xavier School), Guillotine | Teammates | 3 |
+| 📌 | Vision | 4 | Magneto | Enemies | 3 |
+| 📌 | Vision | 4 | Scarlet Witch | Romance | 3 |
+| 📌 | Vision | 4 | Iron Man | Teammates | 3 |
+| 📌 | Iron Fist | 4 | Luke Cage, She-Hulk | Heroes for Hire | 3 |
+| 📌 | Iron Fist | 4 | Dr. Strange, Black Panther, Wolverine | Friends | 3 |
