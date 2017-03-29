@@ -4,6 +4,27 @@
 
 | Status | Champion | Stars | Champion(s) to | Synergy | Rank|
 |:---:|---|:---:|---|---|:---:|
+| 📌 | Abomination | 3 | Rhino | Friends | 2 |
+| 📌 | Abomination | 4 | | | 3 |
+| 📌 | Abomination | 3 | She-Hulk | Enemies | 2 |
+| 📌 | Abomination | 4 | She-Hulk, Red Hulk | | 3 |
+| 📌 | Abomination | 3 | Hulk | Nemesis | 1 |
+| 📌 | Abomination | 4 | | | 2 |
+| 📌 | Agent Venom | 3 | Spider-Man (Classic) | Idol | 2 |
+| 📌 | Agent Venom | 4 | | | 3 |
+| 📌 | Agent Venom | 3 | Venom, Venompool, Spider-Man (Symbiote) | Family | 2 |
+| 📌 | Agent Venom | 4 | | | 3 |
+| 📌 | Agent Venom | 4 | Red Hulk, Groot | Teammates | 3 |
+| 📌 | Ant-Man | 4 | Hulk | Friends | 3 |
+| 📌 | Ant-Man | 5 | | | 3 |
+| 📌 | Ant-Man | 3 | Yellowjacket | Nemesis | 3 |
+| 📌 | Ant-Man | 4 | | | 3 |
+| 📌 | Ant-Man | 5 | | | 3 |
+| 📌 | Ant-Man | 3 | Spider-Man (Classic), Iron Man | Teammates | 2 |
+| 📌 | Ant-Man | 4 | | | 3 |
+| 📌 | Ant-Man | 5 | | | 3 |
+| 📌 | Archangel | 3 | Psylocke | Romance | 2 |
+| 📌 | Archangel | 3 | Phoenix, Beast | Mutant Agenda | 2 |
 | ✅ | Black Bolt | 2 | Kamala Khan, Ronan | Cosmic Supremacy | 1 |
 | ✅ | Black Bolt | 3 | | | 2 |
 | ✅ | Black Bolt | 4 | | | 3 |
