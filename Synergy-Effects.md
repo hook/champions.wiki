@@ -1,12 +1,15 @@
 | Synergy | Rank | Champions | Effect | Amount |
 |---|---|---|---|---|
-| Avengers | 3 | All | Gain {}% chance to Stun with each Special Attack | 25 |
+| Avengers | 2 | All | Gain {}% chance to Stun with each Special Attack | 20 |
+| Avengers | 3 | | | 25 |
 | Cosmic Supremacy | 1 | Cosmic | Gain +{} duration for all Fury, Precision and Armor Up buffs. | 20% |
 | Cosmic Supremacy | 2 | | | 25% |
 | Cosmic Supremacy | 3 | | | 25% |
-| Enemies | 3 | All | Gain +{} Critical Rating | 155 |
-| Family | 2 | All | Gain +{}% Health | 5 |
-| Family | 3 | All | Gain +{}% Health | 6 |
+| Enemies | 2 | All | Gain +{} Critical Rating | 115 |
+| Enemies | 3 | | | 155 |
+| Family | 1 | All | Gain +{}% Health | 4 |
+| Family | 2 | | | 5 |
+| Family | 3 | | | 6 |
 | Friends | 1 | All | Gain +{} Armor Rating | 70 |
 | Friends | 2 | | | 95 |
 | Friends | 3 | | | 130 |
@@ -16,12 +19,17 @@
 | Idol | 2 | All | Gain +{}% Health and Attack | 3 |
 | Idol | 3 | | | 4 |
 | Mutant Agenda | 2 | Mutants | Gain +{}% Special Attack Damage | 10 |
+| Mutant Agenda | 3 | | | 12 |
 | Nemesis | 1 | All | Gain +{}% Attack | 4 |
 | Nemesis | 2 | | | 5 |
+| Nemesis | 3 | | | 6 |
 | Rivals | 2 | All | Gain +{} Critical Damage Rating | 90 |
 | Rivals | 3 | | | 115 |
 | Romance | 2 | All | Gain {}% Power Gain | 4 |
 | Romance | 3 | | | 5 |
 | S.H.I.E.L.D Agents | 3 | All | Gain +{}% Ability Accuracy | 15 |
 | S.H.I.E.L.D Clearance | 3 | Quake, Black Widow | Gain +{}% Ability Accuracy, Duration, and Potency | 15 |
-| Teammates | 3 | All | Gain {}% Perfect Block Chance | 5 |
+| Skill Domination | 2 | Skill | Deal +{}% Bleed Damage | 20 |
+| Teammates | 1 | All | Gain {}% Perfect Block Chance | 3 |
+| Teammates | 2 | | | 4 |
+| Teammates | 3 | | | 5 |
