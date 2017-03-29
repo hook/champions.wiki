@@ -25,29 +25,76 @@
 | 📌 | Ant-Man | 5 | | | 3 |
 | 📌 | Archangel | 3 | Psylocke | Romance | 2 |
 | 📌 | Archangel | 3 | Phoenix, Beast | Mutant Agenda | 2 |
-| ✅ | Black Bolt | 2 | Kamala Khan, Ronan | Cosmic Supremacy | 1 |
+| 📌 | Beast | 3 | Gambit | Friends | 2 |
+| 📌 | Beast | 3 | Iron Patriot | Enemies | 2 |
+| 📌 | Beast | 3 | Nightcrawler, Colossus | Mutant Agenda | 2 |
+| ✅ | Black Bolt | 2 | Ms. Marvel (Kamala Khan), Ronan | Cosmic Supremacy | 1 |
 | ✅ | Black Bolt | 3 | | | 2 |
 | ✅ | Black Bolt | 4 | | | 3 |
-| ✅ | Black Bolt | 2 | Spider-Man (Classic), Cyclops (Xavier) | Friends | 1 |
+| ✅ | Black Bolt | 2 | Spider-Man (Classic), Cyclops (New Xavier School) | Friends | 1 |
 | ✅ | Black Bolt | 3 | | | 2 |
 | ✅ | Black Bolt | 4 | | | 3 |
 | ✅ | Black Bolt | 3 | Kang | Nemesis | 1 |
 | ✅ | Black Bolt | 4 | | | 2 |
 | ✅ | Black Bolt | 3 | Hulk | Rivals | 2 |
 | ✅ | Black Bolt | 4 | | | 3 |
-| 📌 | Black Panther | 4 | Deadpool | Enemies | 2 |
-| 📌 | Black Panther | 4 | Storm | Romance | 3 |
-| 📌 | Black Panther | 4 | Iron Fist, Iron Fist (Immortal) | Rivals | 3 |
-| 📌 | Black Widow | 4 | Captain Marvel, Ms. Marvel | Friends | 3 |
-| 📌 | Black Widow | 4 | Winter Soldier, Hawkeye | Romance | 3 |
-| 📌 | Black Widow | 4 | Hulk, Hulkbuster | Avengers | 3 |
-| ❌ | Captain Marvel | | | | |
-| ❌ | Civil Warrior | | | | |
-| 📌 | Colossus | 4 | Wolverine, Old Man Logan | Friends | 3 |
-| 📌 | Colossus | 4 | Juggernaut | Enemies | 3 |
-| 📌 | Colossus | 4 | Magik | Family | 2 |
-| 📌 | Crossbones | 4 | Captain America, Captain America (WWII), Falcon | Enemies | 3 |
+| 📌 | Black Panther | 3 | Deadpool | Enemies | 2 |
+| 📌 | Black Panther | 4 | | | 3 |
+| 📌 | Black Panther | 5 | | | 3 |
+| 📌 | Black Panther | 3 | Storm | Romance | 2 |
+| 📌 | Black Panther | 4 | | | 3 |
+| 📌 | Black Panther | 5 | | | 3 |
+| 📌 | Black Panther | 3 | Iron Fist, Iron Fist (Immortal) | Rivals | 2 |
+| 📌 | Black Panther | 4 | | | 3 |
+| 📌 | Black Panther | 5 | | | 3 |
+| 📌 | Black Panther (Civil War) | 3 | Vision (Age of Ultron), Black Widow | Friends | 2 |
+| 📌 | Black Panther (Civil War) | 3 | Winter Soldier | Nemesis | 2 |
+| 📌 | Black Panther (Civil War) | 3 | Ant-Man | Rivals | 2 |
+| 📌 | Black Panther (Civil War) | 3 | Hawkeye, Black Panther | Skill Domination | 2 |
+| 📌 | Black Widow | 3 | Captain Marvel, Ms. Marvel | Friends | 2 |
+| 📌 | Black Widow | 4 | | | 3 |
+| 📌 | Black Widow | 3 | Winter Soldier, Hawkeye | Romance | 2 |
+| 📌 | Black Widow | 4 | | | 3 |
+| 📌 | Black Widow | 3 | Hulk, Hulkbuster | Avengers | 2 |
+| 📌 | Black Widow | 4 | | | 3 |
+| 📌 | Cable | 3 | Cyclops (New Xavier School), Cyclops (Blue Team), Phoenix | Family | 2 |
+| 📌 | Captain America | 3 | Spider-Man (Classic), Spider-Man (Symbiote), Winter Soldier | Friends | 2 |
+| 📌 | Captain America | 4 | | | 3 |
+| 📌 | Captain America | 3 | Superior Iron Man, Iron Man | Enemies | 2 |
+| 📌 | Captain America | 4 | | | 3 |
+| 📌 | Captain America (WWII) | 3 | Winter Soldier, Wolverine, Guillotine | Friends | 2 |
+| 📌 | Captain America (WWII) | 4 | | | 3 |
+| 📌 | Captain Marvel | 3 | Captain America, Gamora, Iron Man | Friends | 2 |
+| 📌 | Captain Marvel | 4 | | | 3 |
+| 📌 | Captain Marvel | 4 | Wolverine | Romance | 3 |
+| 📌 | Civil Warrior | 3 | Winter Soldier, Falcon | Friends | 2 |
+| 📌 | Civil Warrior | 4 | | | 3 |
+| 📌 | Civil Warrior | 3 | Guillotine | Teammates | 2 |
+| 📌 | Civil Warrior | 4 | | | 3 |
+| 📌 | Civil Warrior | 4 | Iron Man, Hulkbuster | Rivals | 3 |
+| 📌 | Colossus | 3 | Wolverine, Old Man Logan | Friends | 2 |
+| 📌 | Colossus | 4 | | | 3 |
+| 📌 | Colossus | 3 | Juggernaut | Enemies | 2 |
+| 📌 | Colossus | 4 | | | 3 |
+| 📌 | Colossus | 3 | Magik | Family | 1 |
+| 📌 | Colossus | 4 | | | 2 |
+| 📌 | Crossbones | 3 | Captain America, Captain America (WWII), Falcon | Enemies | 2 |
+| 📌 | Crossbones | 4 | | | 3 |
+| 📌 | Crossbones | 3 | Winter Soldier | Rivals | 2 |
 | 📌 | Crossbones | 4 | Winter Soldier, Black Widow | Rivals | 3 |
+| 📌 | Cyclops (Blue Team) | 3 | Magneto | Nemesis | 1 |
+| 📌 | Cyclops (Blue Team) | 4 | | | 2 |
+| 📌 | Cyclops (Blue Team) | 4 | Phoenix | Romance | 3 |
+| 📌 | Cyclops (Blue Team) | 3 | Storm | Teammates | 1 |
+| 📌 | Cyclops (Blue Team) | 4 | | | 2 |
+| 📌 | Cyclops (Blue Team) | 3 | Colossus, Wolverine | Mutant Agenda | 2 |
+| 📌 | Cyclops (Blue Team) | 4 | | | 3 |
+| 📌 | Cyclops (New Xavier School) | 3 | Magento | Nemesis | 1 |
+| 📌 | Cyclops (New Xavier School) | 4 | | | 2 |
+| 📌 | Cyclops (New Xavier School) | 3 | Wolverine | Rivals | 2 |
+| 📌 | Cyclops (New Xavier School) | 4 | | | 3 |
+| 📌 | Cyclops (New Xavier School) | 3 | Storm, Colossus | Mutant Agenda | 2 |
+| 📌 | Cyclops (New Xavier School) | 4 | | | 2 |
 | ✅ | Dormammu | 4 | Hood| Inseperable| 3 |
 | ❌ | Dormammu | 4 | Guillotine | Inseperable| 3 |
 | 📌 | Dr. Strange | 4 | Thor, Wolverine (X-23), Spider-Man (Classic) | Friends | 3 |
