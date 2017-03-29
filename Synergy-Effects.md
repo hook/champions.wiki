@@ -15,7 +15,7 @@
 | Heroes for Hire | 3 | All | Gain +{} Block Proficiency and Physical Resistance | 85 |
 | Idol | 2 | All | Gain +{}% Health and Attack | 3 |
 | Idol | 3 | | | 4 |
-| Mutant Agenda | 2 | All | Mutants gain +{}% Special Attack Damage | 10 |
+| Mutant Agenda | 2 | Mutants | Gain +{}% Special Attack Damage | 10 |
 | Nemesis | 1 | All | Gain +{}% Attack | 4 |
 | Nemesis | 2 | | | 5 |
 | Rivals | 2 | All | Gain +{} Critical Damage Rating | 90 |
