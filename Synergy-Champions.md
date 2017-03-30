@@ -145,6 +145,12 @@
 | 📌 | Magneto (Marvel Now) | 4 | Cyclops (New Xavier School), Magik | Teammates | 3 |
 | 📌 | Magneto (Marvel Now) | 4 | Wolverine | Rivals | 3 |
 | ❌ | Miss Marvel | | | | |
+| 📌 | Old Man Logan | 2 | Wolverine | Enemies | 1
+| 📌 | Old Man Logan | 3 | Hawkeye | Friends | 2
+| 📌 | Old Man Logan | 3 | Wolverine | Enemies | 2
+| 📌 | Old Man Logan | 4 | Hawkeye | Friends | 3
+| 📌 | Old Man Logan | 4 | Wolverine | Enemies | 3
+| 📌 | Old Man Logan | 4 | Hulk | Nemesis | 3
 | ❌ | Phoenix | | | | |
 | 📌 | Quake | 4 | Iron Patriot, Crossbones | Enemies | 3 |
 | 📌 | Quake | 4 | Hawkeye | S.H.I.E.L.D Agents | 3 |
