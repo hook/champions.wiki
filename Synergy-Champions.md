@@ -63,7 +63,7 @@
 | 📌 | Captain America | 3 | Superior Iron Man, Iron Man | Enemies | 2 |
 | 📌 | Captain America | 4 | | | 3 |
 | 📌 | Captain America (WWII) | 3 | Winter Soldier, Wolverine, Guillotine | Friends | 2 |
-| 📌 | Captain America (WWII) | 4 | Winter Soldier, Wolverine, Guillotine | Friends | 3 |
+| 📌 | Captain America (WWII) | 4 | Winter Soldier, Wolverine, Guillotine | | 3 |
 | 📌 | Captain Marvel | 3 | Captain America, Gamora, Iron Man | Friends | 2 |
 | 📌 | Captain Marvel | 4 | | | 3 |
 | 📌 | Captain Marvel | 4 | Wolverine | Romance | 3 |
@@ -95,27 +95,91 @@
 | 📌 | Cyclops (New Xavier School) | 4 | | | 3 |
 | 📌 | Cyclops (New Xavier School) | 3 | Storm, Colossus | Mutant Agenda | 2 |
 | 📌 | Cyclops (New Xavier School) | 4 | | | 2 |
-| ✅ | Dormammu | 4 | Hood| Inseperable| 3 |
-| ❌ | Dormammu | 4 | Guillotine | Inseperable| 3 |
-| 📌 | Dr. Strange | 4 | Thor, Wolverine (X-23), Spider-Man (Classic) | Friends | 3 |
-| 📌 | Dr. Strange | 4 | Scarlet Witch, Black Bolt | Teammates | 3 |
+| 📌 | Daredevil | 3 | Elektra | Romance | 2 |
+| 📌 | Daredevil | 4 | | | 3 |
+| 📌 | Daredevil | 3 | Luke Cage | Teammates | 1 |
+| 📌 | Daredevil | 4 | | | 2 |
+| 📌 | Daredevil | 3 | Punisher | Rivals | 2 |
+| 📌 | Daredevil | 4 | | | 3 |
+| 📌 | Daredevil (Classic) | 3 | Black Widow, Elektra | Romance | 2 |
+| 📌 | Daredevil (Classic) | 4 | | | 3 |
+| 📌 | Daredevil (Classic) | 3 | Superior Iron Man | Rivals | 2 |
+| 📌 | Daredevil (Classic) | 4 | | | 3 |
+| 📌 | Deadpool | 3 | Rhino | Enemies | 2 |
+| 📌 | Deadpool | 3 | Wolverine, Old Man Logan | Family | 1 |
+| 📌 | Deadpool | 3 | Punisher | Teammates | 2 |
+| 📌 | Deadpool (X-Force) | 4 | Magneto (Marvel Now!) | Friends | 3 |
+| 📌 | Deadpool (X-Force) | 3 | Moon Knight, Deadpool | Rivals | 2 |
+| 📌 | Deadpool (X-Force) | 4 | | | 3 |
+| 📌 | Dormammu | 3 | Hood | Inseparable | 2 |
+| ✅ | Dormammu | 4 | | | 3 |
+| 📌 | Dormammu | 3 | Dr. Strange | Nemesis | 2 |
+| ❌ | Dormammu | 4 | Guillotine | Inseparable | 3 |
+| 📌 | Dr. Strange | 3 | Thor, Wolverine (X-23), Spider-Man (Classic) | Friends | 2 |
+| 📌 | Dr. Strange | 4 | | | 3 |
+| 📌 | Dr. Strange | 3 | Scarlet Witch, Black Bolt | Teammates | 2 |
+| 📌 | Dr. Strange | 4 | | | 3 |
 | 📌 | Dr. Voodoo | 4 | Winter Soldier | Friends | 3 |
 | 📌 | Dr. Voodoo | 4 | Guillotine | Enemies | 3 |
-| 📌 | Dr. Voodoo | 4 | Rogue | Teammates | 3 |
-| 📌 | Dr. Voodoo | 4 | Dr. Strange | Rivals | 3 |
-| ❌ | Drax | | | | |
-| 📌 | Electro | 4 | Rhino | Friends | 3 |
+| 📌 | Dr. Voodoo | 3 | Rogue | Teammates | 2 |
+| 📌 | Dr. Voodoo | 4 | | | 3 |
+| 📌 | Dr. Voodoo | 3 | Dr. Strange | Rivals | 2 |
+| 📌 | Dr. Voodoo | 4 | | | 3 |
+| 📌 | Drax | 4 | Ronan | Enemies | 3 |
+| 📌 | Drax | 3 | Star-Lord, Agent Venom | Teammates | 2 |
+| 📌 | Drax | 4 | | | 3 |
+| 📌 | Drax | 3 | Gamora | Rivals | 2 |
+| 📌 | Drax | 4 | | | 3 |
+| 📌 | Electro | 3 | Rhino | Friends | 2 |
+| 📌 | Electro | 4 | | | 3 |
 | 📌 | Electro | 4 | Spider-Man (Miles Morales) | Enemies | 3 |
-| 📌 | Electro | 4 | Spider-Man (Classic) | Nemesis | 2 |
-| 📌 | Electro | 4 | Venom | Teammates | 3 |
-| 📌 | Gamora | 4 | Star-Lord, She-Hulk | Friends | 3 |
-| 📌 | Gamora | 4 | Agent Venom | Teammates | 3 |
-| 📌 | Gamora | 4 | Drax | Rivals | 3 |
-| ❌ | Groot | | | | |
+| 📌 | Electro | 3 | Spider-Man (Classic) | Nemesis | 1 |
+| 📌 | Electro | 4 | | | 2 |
+| 📌 | Electro | 3 | Venom | Teammates | 2 |
+| 📌 | Electro | 4 | | | 3 |
+| 📌 | Elektra | 3 | Wolverine | Friends | 2 |
+| 📌 | Elektra | 4 | | | 3 |
+| 📌 | Elektra | 3 | Daredevil (Classic), Daredevil | Romance | 2 |
+| 📌 | Elektra | 4 | | | 3 |
+| 📌 | Elektra | 4 | Deadpool, Deadpool (X-Force) | Teammates | 3 |
+| 📌 | Elektra | 3 | Black Widow | Rivals | 2 |
+| 📌 | Elektra | 4 | | | 3 |
+| 📌 | Falcon | 3 | Captain America, Captain America (WWII) | Friends | 2 |
+| 📌 | Falcon | 4 | | | 3 |
+| 📌 | Falcon | 3 | War Machine, Black Widow, Vision (Age of Ultron), Black Panther (Civil War) | Enemies | 2 |
+| 📌 | Falcon | 4 | | | 3 |
+| 📌 | Falcon | 4 | Ant-Man, Hawkeye | Teammates | 3 |
+| 📌 | Gambit | 3 | Wolverine (X-23) | Friends | 2 |
+| 📌 | Gambit | 4 | | | 3 |
+| 📌 | Gambit | 4 | Magneto | Enemies | 3 |
+| 📌 | Gambit | 3 | Nightcrawler, Beast | Teammates | 2 |
+| 📌 | Gambit | 4 | | | 3 |
+| 📌 | Gamora | 3 | Star-Lord | Friends | 2 |
+| 📌 | Gamora | 4 | Star-Lord, She-Hulk | | 3 |
+| 📌 | Gamora | 3 | Agent Venom | Teammates | 2 |
+| 📌 | Gamora | 4 | | | 3 |
+| 📌 | Gamora | 3 | Drax | Rivals | 2 |
+| 📌 | Gamora | 4 | | | 3 |
+| 📌 | Ghost Rider | 3 | Wolverine (X-23), Deadpool, Elektra | Teammates | 2 |
+| 📌 | Groot | 3 | Rocket Raccoon | Inseparable | 2 |
+| 📌 | Groot | 4 | | | 3 |
+| 📌 | Groot | 3 | Star-Lord | Friends | 2 |
+| 📌 | Groot | 4 | | | 3 |
+| 📌 | Groot | 3 | Drax | Teammates | 1 |
+| 📌 | Groot | 4 | Drax, Gamora | | 2 |
 | 📌 | Guillotine | 4 | Black Panther | Friends | 3 |
-| 📌 | Guillotine | 4 | Venom | Nemesis | 3 |
-| 📌 | Guillotine | 4 | Captain America (WWII) | Teammates | 3 |
-| 📌 | Guillotine | 4 | Magik | Rivals | 3 |
+| 📌 | Guillotine | 3 | Venom | Nemesis | 2 |
+| 📌 | Guillotine | 4 | | | 3 |
+| 📌 | Guillotine | 3 | Captain America (WWII) | Teammates | 2 |
+| 📌 | Guillotine | 4 | | | 3 |
+| 📌 | Guillotine | 3 | Magik | Rivals | 2 |
+| 📌 | Guillotine | 4 | | | 3 |
+| 📌 | Gwenpool | 3 | Howard The Duck | Friends | 2 |
+| 📌 | Gwenpool | 3 | Spider-Man (Symbiote) | Teammates | 2 |
+| 📌 | Hawkeye | 3 | Iron Man, Moon Knight | Friends | 2 |
+| 📌 | Hawkeye | 4 | Hulk, Iron Man, Moon Knight | | 3 |
+| 📌 | Hawkeye | 3 | Scarlet Witch | Romance | 2 |
+| 📌 | Hawkeye | 4 | | | 3 |
 | ✅ | Hood | 4 | Dormammu| Dark Empowerment| 3 |
 | 📌 | Hulkbuster | 5 | Ultron | Enemies | 3 |
 | 📌 | Hulkbuster | 5 | Iron Man | Family | 2 |
@@ -141,9 +205,9 @@
 | 📌 | Magik | 5 | | | |
 | 📌 | Magik | 4 | Cyclops (New Xavier School), Guillotine | Teammates | 3 |
 | 📌 | Magik | 5 | | | |
-| 📌 | Magneto (Marvel Now) | 4 | Black Bolt | Nemesis | 3 |
-| 📌 | Magneto (Marvel Now) | 4 | Cyclops (New Xavier School), Magik | Teammates | 3 |
-| 📌 | Magneto (Marvel Now) | 4 | Wolverine | Rivals | 3 |
+| 📌 | Magneto (Marvel Now!) | 4 | Black Bolt | Nemesis | 3 |
+| 📌 | Magneto (Marvel Now!) | 4 | Cyclops (New Xavier School), Magik | Teammates | 3 |
+| 📌 | Magneto (Marvel Now!) | 4 | Wolverine | Rivals | 3 |
 | ❌ | Miss Marvel | | | | |
 | ❌ | Mordo | 4 | Dr. Strange | Friends | 3 |
 | ❌ | Mordo | 4 | Thor | Enemies | 3 |
