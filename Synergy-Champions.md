@@ -63,7 +63,7 @@
 | 📌 | Captain America | 3 | Superior Iron Man, Iron Man | Enemies | 2 |
 | 📌 | Captain America | 4 | | | 3 |
 | 📌 | Captain America (WWII) | 3 | Winter Soldier, Wolverine, Guillotine | Friends | 2 |
-| 📌 | Captain America (WWII) | 4 | | | 3 |
+| 📌 | Captain America (WWII) | 4 | Winter Soldier, Wolverine, Guillotine | Friends | 3 |
 | 📌 | Captain Marvel | 3 | Captain America, Gamora, Iron Man | Friends | 2 |
 | 📌 | Captain Marvel | 4 | | | 3 |
 | 📌 | Captain Marvel | 4 | Wolverine | Romance | 3 |
@@ -145,13 +145,24 @@
 | 📌 | Magneto (Marvel Now) | 4 | Cyclops (New Xavier School), Magik | Teammates | 3 |
 | 📌 | Magneto (Marvel Now) | 4 | Wolverine | Rivals | 3 |
 | ❌ | Miss Marvel | | | | |
+| ❌ | Mordo | 4 | Dr. Strange | Friends | 3 |
+| ❌ | Mordo | 4 | Thor | Enemies | 3 |
+| ❌ | Mordo | 4 | Falcon,Abomination | Enemies | 2 |
+| ❌ | Mordo | 4 | Dr. Strange | Rivals | 3 |
+| 📌 | Nightcrawler | 4 | Beast | Friends | 3 |
+| 📌 | Nightcrawler | 4 | Juggernaut | Enemies | 3 |
+| 📌 | Nightcrawler | 4 | Cyclops (New Xavier School),Cyclops (Blue Team) | Teammates | 3 |
+| 📌 | Nightcrawler | 4 | Wolverine (X-23) | Rivals | 3 |
 | 📌 | Old Man Logan | 2 | Wolverine | Enemies | 1
 | 📌 | Old Man Logan | 3 | Hawkeye | Friends | 2
 | 📌 | Old Man Logan | 3 | Wolverine | Enemies | 2
 | 📌 | Old Man Logan | 4 | Hawkeye | Friends | 3
 | 📌 | Old Man Logan | 4 | Wolverine | Enemies | 3
 | 📌 | Old Man Logan | 4 | Hulk | Nemesis | 3
-| ❌ | Phoenix | | | | |
+| ❌ | Phoenix | 4 | Storm | Friends | 3 |
+| ❌ | Phoenix | 4 | Beast,Nightcrawler | Teammates | 3 |
+| ❌ | Phoenix | 4 | Gamora | Teammates | 3 |
+| ❌ | Phoenix | 4 | Cyclops (Blue Team),Wolverine | It's Complicated | 3 |
 | 📌 | Quake | 4 | Iron Patriot, Crossbones | Enemies | 3 |
 | 📌 | Quake | 4 | Hawkeye | S.H.I.E.L.D Agents | 3 |
 | 📌 | Quake | 4 | Black Widow | S.H.I.E.L.D Clearance | 3 |
