@@ -15,7 +15,8 @@
 | Friends | 3 | | | 130 |
 | Friends (2) | 2 | All | Gain +{}% Health | 5 |
 | Friends (3) | 2 | All | Gain +{}% Attack | 5 |
-| Heroes for Hire | 3 | All | Gain +{} Block Proficiency and Physical Resistance | 85 |
+| Heroes for Hire | 2 | All | Gain +{} Block Proficiency and Physical Resistance | 75 |
+| Heroes for Hire | 3 | | | 85 |
 | Idol | 2 | All | Gain +{}% Health and Attack | 3 |
 | Idol | 3 | | | 4 |
 | Inseparable | 2 | All | Gain +{}% Special 3 Damage | 8 |
