@@ -466,8 +466,22 @@
 | 📌 | War Machine | 4 | Hawkeye, Black Panther | Enemies | 3 |
 | 📌 | War Machine | 3 | Black Widow | Teammates | 2 |
 | 📌 | War Machine | 4 | | | 3 |
-| 📌 | Wolverine (X-23) | 4 | Wolverine, Old Man Logan | Family | 3 |
+| 📌 | Winter Soldier | 3 | Wolverine, Captain America (WWII) | Friends | 2 |
+| 📌 | Winter Soldier | 4 | | | 3 |
+| 📌 | Winter Soldier | 3 | Captain America | Teammates | 2 |
+| 📌 | Winter Soldier | 4 | | | 3 |
+| 📌 | Wolverine | 3 | Captain America, Captain America (WWII) | Friends | 2 |
+| 📌 | Wolverine | 4 | | | 3 |
+| 📌 | Wolverine | 3 | Magneto | Enemies | 2 |
+| 📌 | Wolverine | 4 | | | 3 |
+| 📌 | Wolverine | 3 | Cyclops (New Xavier School), Cyclops (Blue Team) | Rivals | 2 |
+| 📌 | Wolverine | 4 | | | 3 |
+| 📌 | Wolverine (X-23) | 3 | Wolverine, Old Man Logan | Family | 2 |
+| 📌 | Wolverine (X-23) | 4 | | | 3 |
+| 📌 | Wolverine (X-23) | 3 | Agent Venom | Teammates | 2 |
 | 📌 | Wolverine (X-23) | 4 | Agent Venom, Red Hulk | Teammates | 3 |
 | 📌 | Yellowjacket | 4 | Superior Iron Man | Idol | 3 |
-| 📌 | Yellowjacket | 4 | Ant-Man | Nemesis | 3 |
-| 📌 | Yellowjacket | 4 | Ultron, Joe Fixit | Rivals | 3 |
+| 📌 | Yellowjacket | 3 | Ant-Man | Nemesis | 2 |
+| 📌 | Yellowjacket | 4 | | | 3 |
+| 📌 | Yellowjacket | 3 | Ultron, Joe Fixit | Rivals | 2 |
+| 📌 | Yellowjacket | 4 | | | 3 |
