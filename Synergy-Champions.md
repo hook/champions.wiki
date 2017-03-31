@@ -181,7 +181,6 @@
 | 📌 | Hawkeye | 3 | Scarlet Witch | Romance | 2 |
 | 📌 | Hawkeye | 4 | | | 3 |
 | 📌 | Howard the Duck | 3 | She-Hulk, Rocket Raccoon | Friends | 2 |
-| ✅ | Hood | 4 | Dormammu| Dark Empowerment| 3 |
 | 📌 | Hulk | 3 | Hawkeye | Friends | 2 |
 | 📌 | Hulk | 4 | | | 3 |
 | 📌 | Hulk | 3 | Abomination | Enemies | 2 |
@@ -409,23 +408,64 @@
 | 📌 | Superior Iron Man | 3 | Daredevil (Classic) | Rivals | 2 |
 | 📌 | Superior Iron Man | 4 | | | 3 |
 | ❌ | Thanos | | | | |
-| 📌 | Thor | 4 | Dr. Strange, Iron Man| Friends | 3 |
-| 📌 | Thor | 4 | Juggernaut | Enemies | 3 |
-| 📌 | Ultron | 4 | Scarlet Witch | Friends | 3 |
-| 📌 | Ultron | 4 | Black Widow | Enemies | 3 |
-| 📌 | Ultron | 4 | Iron Man, Superior Iron Man | Family | 3 |
-| 📌 | Unstoppable Colossus | 4 | Wolverine, Old Man Logan | Friends | 3 |
-| 📌 | Unstoppable Colossus | 4 | Magik | Family | 3 |
-| 📌 | Unstoppable Colossus | 4 | Cyclops (New Xavier School) | Teammates | 5 |
-| 📌 | Unstoppable Colossus | 4 | Juggernaut | Rivals | 3 |
-| ❌ | Venom | | | | |
-| ❌ | Venompool | | | | |
-| 📌 | Vision | 4 | Magneto | Enemies | 3 |
-| 📌 | Vision | 4 | Scarlet Witch | Romance | 3 |
-| 📌 | Vision | 4 | Iron Man | Teammates | 3 |
-| 📌 | Vision (Age of Ultron) | 4 | Scarlet Witch | Enemies | 3 |
-| 📌 | Vision (Age of Ultron) | 4 | Ultron | Nemesis | 3 |
-| 📌 | Vision (Age of Ultron) | 4 | Iron Man | Family | 3 |
+| 📌 | The Hood | 3 | Joe Fixit | Crime Bosses | 2 |
+| 📌 | The Hood | 3 | Dr. Voodoo, Punisher | Enemies | 2 |
+| 📌 | The Hood | 3 | Iron Patriot, Loki | Teammates | 2 |
+| ✅ | The Hood | 4 | Dormammu | Dark Empowerment | 3 |
+| 📌 | Thor | 3 | Dr. Strange, Iron Man | Friends | 2 |
+| 📌 | Thor | 4 | | | 3 |
+| 📌 | Thor | 3 | Juggernaut | Enemies | 2 |
+| 📌 | Thor | 4 | | | 3 |
+| 📌 | Thor (Jane Foster) | 4 | Black Widow | Friends | 3 |
+| 📌 | Thor (Jane Foster) | 3 | Thor | Romance | 2 |
+| 📌 | Thor (Jane Foster) | 4 | | | 3 |
+| 📌 | Thor (Jane Foster) | 3 | Vision | Teammates | 2 |
+| 📌 | Thor (Jane Foster) | 4 | Vision, Joe Fixit | Teammates | 3 |
+| 📌 | Ultron | 3 | Scarlet Witch | Friends | 2 |
+| 📌 | Ultron | 4 | | | 3 |
+| 📌 | Ultron | 3 | Black Widow | Enemies | 2 |
+| 📌 | Ultron | 4 | | | 3 |
+| 📌 | Ultron | 3 | Iron Man, Superior Iron Man | Family | 2 |
+| 📌 | Ultron | 4 | | | 3 |
+| 📌 | Unstoppable Colossus | 3 | Wolverine, Old Man Logan | Friends | 2 |
+| 📌 | Unstoppable Colossus | 4 | | | 3 |
+| 📌 | Unstoppable Colossus | 3 | Magik | Family | 2 |
+| 📌 | Unstoppable Colossus | 4 | | | 3 |
+| 📌 | Unstoppable Colossus | 3 | Cyclops (New Xavier School) | Teammates | 2 |
+| 📌 | Unstoppable Colossus | 4 | | | 3 |
+| 📌 | Unstoppable Colossus | 3 | Juggernaut | Rivals | 2 |
+| 📌 | Unstoppable Colossus | 4 | | | 3 |
+| 📌 | Venom | 3 | Spider-Man (Classic) | Nemesis | 2 |
+| 📌 | Venom | 4 | | | 3 |
+| 📌 | Venom | 3 | Spider-Man (Symbiote) | Family | 1 |
+| 📌 | Venom | 4 | | | 2 |
+| 📌 | Venom | 4 | Joe Fixit | Teammates | 3 |
+| 📌 | Venom | 3 | Electro | Rivals | 2 |
+| 📌 | Venom | 4 | | | 3 |
+| 📌 | Venompool | 3 | Venom | Inseparable | 2 |
+| 📌 | Venompool | 4 | | | 3 |
+| 📌 | Venompool | 3 | Deadpool | Friends | 2 |
+| 📌 | Venompool | 4 | Deadpool, Deadpool (X-Force) | Friends | 3 |
+| 📌 | Venompool | 3 | Agent Venom, Spider-Man (Symbiote) | Family | 2 |
+| 📌 | Venompool | 4 | | | 3 |
+| 📌 | Vision | 3 | Magneto | Enemies | 2 |
+| 📌 | Vision | 4 | | | 3 |
+| 📌 | Vision | 3 | Scarlet Witch | Romance | 2 |
+| 📌 | Vision | 4 | | | 3 |
+| 📌 | Vision | 3 | Iron Man | Teammates | 2 |
+| 📌 | Vision | 4 | | | 3 |
+| 📌 | Vision (Age of Ultron) | 3 | Scarlet Witch | Enemies | 2 |
+| 📌 | Vision (Age of Ultron) | 4 | | | 3 |
+| 📌 | Vision (Age of Ultron) | 3 | Ultron | Nemesis | 2 |
+| 📌 | Vision (Age of Ultron) | 4 | | | 3 |
+| 📌 | Vision (Age of Ultron) | 3 | Iron Man | Family | 2 |
+| 📌 | Vision (Age of Ultron) | 4 | | | 3 |
+| 📌 | War Machine | 3 | Hulkbuster | Friends | 2 |
+| 📌 | War Machine | 4 | | | 3 |
+| 📌 | War Machine | 3 | Hawkeye | Enemies | 2 |
+| 📌 | War Machine | 4 | Hawkeye, Black Panther | Enemies | 3 |
+| 📌 | War Machine | 3 | Black Widow | Teammates | 2 |
+| 📌 | War Machine | 4 | | | 3 |
 | 📌 | Wolverine (X-23) | 4 | Wolverine, Old Man Logan | Family | 3 |
 | 📌 | Wolverine (X-23) | 4 | Agent Venom, Red Hulk | Teammates | 3 |
 | 📌 | Yellowjacket | 4 | Superior Iron Man | Idol | 3 |
