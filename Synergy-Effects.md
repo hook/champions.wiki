@@ -5,6 +5,7 @@
 | Cosmic Supremacy | 1 | Cosmic | Gain +{} duration for all Fury, Precision and Armor Up buffs. | 20% |
 | Cosmic Supremacy | 2 | | | 25% |
 | Cosmic Supremacy | 3 | | | 25% |
+| Crime Bosses | 2 | All | Gain +{} Armor and Critical Rating | 50 |
 | Enemies | 2 | All | Gain +{} Critical Rating | 115 |
 | Enemies | 3 | | | 155 |
 | Family | 1 | All | Gain +{}% Health | 4 |
