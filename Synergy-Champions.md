@@ -242,36 +242,77 @@
 | 📌 | Loki | 3 | Thor | Family | 2 |
 | 📌 | Loki | 4 | | | 3 |
 | 📌 | Loki | 4 | Magneto, Magneto (Marvel Now!) | Masterminds | 2 |
-| 📌 | Magik | 4 | Storm | Friends | 3 |
-| 📌 | Magik | 5 | | | |
+| 📌 | Luke Cage | 3 | Iron Fist, Iron Fist (Immortal) | Heroes for Hire | 2 |
+| 📌 | Luke Cage | 4 | | | 3 |
+| 📌 | Luke Cage | 3 | Juggernaut, Iron Patriot | Thunderbolts | 1 |
+| 📌 | Luke Cage | 4 | | | 2 |
+| 📌 | Luke Cage | 3 | Rhino | Enemies | 2 |
+| 📌 | Luke Cage | 4 | | | 3 |
+| 📌 | Luke Cage | 4 | Daredevil (Classic) | Teammates | 2 |
+| 📌 | Magik | 3 | Storm | Friends | 2 |
+| 📌 | Magik | 4 | | | 3 |
+| 📌 | Magik | 5 | | | 3 |
 | 📌 | Magik | 4 | Juggernaut | Enemies | 3 |
-| 📌 | Magik | 5 | | | |
-| 📌 | Magik | 4 | Colossus, Unstoppable Colossus| Family | 2 |
-| 📌 | Magik | 5 | | | |
-| 📌 | Magik | 4 | Cyclops (New Xavier School), Guillotine | Teammates | 3 |
-| 📌 | Magik | 5 | | | |
+| 📌 | Magik | 5 | | | 3 |
+| 📌 | Magik | 3 | Colossus, Unstoppable Colossus | Family | 1 |
+| 📌 | Magik | 4 | | | 2 |
+| 📌 | Magik | 5 | | | 2 |
+| 📌 | Magik | 3 | Cyclops (New Xavier School), Guillotine | Teammates | 2 |
+| 📌 | Magik | 4 | | | 3 |
+| 📌 | Magik | 5 | | | 3 |
+| 📌 | Magneto | 4 | Magik | Friends | 3 |
+| 📌 | Magneto | 3 | Wolverine | Enemies | 2 |
+| 📌 | Magneto | 4 | | | 3 |
+| 📌 | Magneto | 3 | Cyclops (New Xavier School), Cyclops (Blue Team) | Nemesis | 2 |
+| 📌 | Magneto | 4 | | | 3 |
+| 📌 | Magneto | 3 | Storm | Rivals | 2 |
+| 📌 | Magneto | 4 | | | 3 |
 | 📌 | Magneto (Marvel Now!) | 4 | Black Bolt | Nemesis | 3 |
-| 📌 | Magneto (Marvel Now!) | 4 | Cyclops (New Xavier School), Magik | Teammates | 3 |
-| 📌 | Magneto (Marvel Now!) | 4 | Wolverine | Rivals | 3 |
-| ❌ | Miss Marvel | | | | |
-| ❌ | Mordo | 4 | Dr. Strange | Friends | 3 |
-| ❌ | Mordo | 4 | Thor | Enemies | 3 |
-| ❌ | Mordo | 4 | Falcon,Abomination | Enemies | 2 |
-| ❌ | Mordo | 4 | Dr. Strange | Rivals | 3 |
-| 📌 | Nightcrawler | 4 | Beast | Friends | 3 |
-| 📌 | Nightcrawler | 4 | Juggernaut | Enemies | 3 |
-| 📌 | Nightcrawler | 4 | Cyclops (New Xavier School),Cyclops (Blue Team) | Teammates | 3 |
+| 📌 | Magneto (Marvel Now!) | 3 | Cyclops (New Xavier School), Magik | Teammates | 2 |
+| 📌 | Magneto (Marvel Now!) | 4 | | | 3 |
+| 📌 | Magneto (Marvel Now!) | 3 | Wolverine | Rivals | 2 |
+| 📌 | Magneto (Marvel Now!) | 4 | | | 3 |
+| 📌 | Moon Knight | 3 | Spider-Man (Classic) | Friends | 2 |
+| 📌 | Moon Knight | 4 | | | 3 |
+| 📌 | Moon Knight | 4 | Iron Patriot | Enemies | 3 |
+| 📌 | Moon Knight | 3 | Daredevil (Classic) | Teammates | 2 |
+| 📌 | Moon Knight | 4 | | | 3 |
+| 📌 | Moon Knight | 3 | Deadpool (X-Force), Deadpool | Rivals | 2 |
+| 📌 | Moon Knight | 4 | | | 3 |
+| 📌 | Mordo | 3 | Dr. Strange | Friends | 2 |
+| 📌 | Mordo | 4 | | | 3 |
+| 📌 | Mordo | 3 | Thor | Enemies | 2 |
+| 📌 | Mordo | 4 | | | 3 |
+| 📌 | Mordo | 3 | Falcon, Abomination | Enemies | 1 |
+| 📌 | Mordo | 4 | | | 2 |
+| 📌 | Mordo | 3 | Dr. Strange | Rivals | 2 |
+| 📌 | Mordo | 4 | | | 3 |
+| 📌 | Ms. Marvel | 3 | Captain America | Friends | 2 |
+| 📌 | Ms. Marvel | 4 | | | 3 |
+| 📌 | Ms. Marvel | 3 | Iron Man, Thor (Jane Foster), Thor, Hulk | Teammates | 2 |
+| 📌 | Ms. Marvel | 4 | | | 3 |
+| 📌 | Ms. Marvel (Kamala Khan) | 3 | Captain Marvel, Ms. Marvel | Idol | 2 |
+| 📌 | Ms. Marvel (Kamala Khan) | 4 | | | 3 |
+| 📌 | Ms. Marvel (Kamala Khan) | 3 | Spider-Man (Miles Morales), Thor (Jane Foster) | Teammates | 2 |
+| 📌 | Ms. Marvel (Kamala Khan) | 4 | Spider-Man (Miles Morales), Thor (Jane Foster), Vision | Teammates | 3 |
+| 📌 | Nightcrawler | 3 | Beast | Friends | 2 |
+| 📌 | Nightcrawler | 4 | | | 3 |
+| 📌 | Nightcrawler | 3 | Juggernaut | Enemies | 2 |
+| 📌 | Nightcrawler | 4 | | | 3 |
+| 📌 | Nightcrawler | 3 | Cyclops (New Xavier School),Cyclops (Blue Team) | Teammates | 2 |
+| 📌 | Nightcrawler | 4 | | | 3 |
 | 📌 | Nightcrawler | 4 | Wolverine (X-23) | Rivals | 3 |
-| 📌 | Old Man Logan | 2 | Wolverine | Enemies | 1
-| 📌 | Old Man Logan | 3 | Hawkeye | Friends | 2
-| 📌 | Old Man Logan | 3 | Wolverine | Enemies | 2
-| 📌 | Old Man Logan | 4 | Hawkeye | Friends | 3
-| 📌 | Old Man Logan | 4 | Wolverine | Enemies | 3
-| 📌 | Old Man Logan | 4 | Hulk | Nemesis | 3
-| ❌ | Phoenix | 4 | Storm | Friends | 3 |
-| ❌ | Phoenix | 4 | Beast,Nightcrawler | Teammates | 3 |
-| ❌ | Phoenix | 4 | Gamora | Teammates | 3 |
-| ❌ | Phoenix | 4 | Cyclops (Blue Team),Wolverine | It's Complicated | 3 |
+| 📌 | Old Man Logan | 2 | Wolverine | Enemies | 1 |
+| 📌 | Old Man Logan | 3 | | | 2 |
+| 📌 | Old Man Logan | 4 | | | 3 |
+| 📌 | Old Man Logan | 3 | Hawkeye | Friends | 2 |
+| 📌 | Old Man Logan | 4 | | | 3 |
+| 📌 | Old Man Logan | 4 | Hulk | Nemesis | 3 |
+| 📌 | Phoenix | 3 | Storm | Friends | 2 |
+| 📌 | Phoenix | 4 | | | 3 |
+| 📌 | Phoenix | 3 | Cyclops (Blue Team), Wolverine | It's Complicated | 2 |
+| 📌 | Phoenix | 4 | | | 3 |
+| 📌 | Phoenix | 4 | Beast, Nightcrawler, Gamora | Teammates | 3 |
 | 📌 | Quake | 4 | Iron Patriot, Crossbones | Enemies | 3 |
 | 📌 | Quake | 4 | Hawkeye | S.H.I.E.L.D Agents | 3 |
 | 📌 | Quake | 4 | Black Widow | S.H.I.E.L.D Clearance | 3 |
