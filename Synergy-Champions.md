@@ -313,28 +313,101 @@
 | 📌 | Phoenix | 3 | Cyclops (Blue Team), Wolverine | It's Complicated | 2 |
 | 📌 | Phoenix | 4 | | | 3 |
 | 📌 | Phoenix | 4 | Beast, Nightcrawler, Gamora | Teammates | 3 |
-| 📌 | Quake | 4 | Iron Patriot, Crossbones | Enemies | 3 |
-| 📌 | Quake | 4 | Hawkeye | S.H.I.E.L.D Agents | 3 |
+| 📌 | Psylocke | 3 | Archangel | Romance | 2 |
+| 📌 | Psylocke | 3 | Storm | Teammates | 2 |
+| 📌 | Punisher | 3 | Rhino | Teammates | 2 |
+| 📌 | Punisher | 3 | Spider-Man (Classic), Daredevil (Classic), Daredevil | Rivals | 2 |
+| 📌 | Quake | 3 | Iron Patriot, Crossbones | Enemies | 2 |
+| 📌 | Quake | 4 | | | 3 |
+| 📌 | Quake | 3 | Hawkeye | S.H.I.E.L.D Agents | 2 |
+| 📌 | Quake | 4 | | | 3 |
 | 📌 | Quake | 4 | Black Widow | S.H.I.E.L.D Clearance | 3 |
-| 📌 | Quake | 4 | Karnak, Black Bolt | Rivals | 3 |
+| 📌 | Quake | 3 | Karnak, Black Bolt | Rivals | 2 |
+| 📌 | Quake | 4 | | | 3 |
+| 📌 | Red Hulk | 3 | Elektra, Agent Venom | Thunderbolts | 1 |
+| 📌 | Red Hulk | 3 | Abomination | Enemies | 1 |
+| 📌 | Red Hulk | 3 | Hulk | Nemesis | 2 |
+| 📌 | Rhino | 3 | Abomination | Friends | 2 |
 | 📌 | Rhino | 4 | Abomination, Punisher | Friends | 3 |
-| 📌 | Rhino | 4 | Spider-Man (Classic), Spider-Gwen | Enemies | 3 |
-| 📌 | Rhino | 4 | Electro | Teammates | 3 |
-| 📌 | Ronan | 5 | Iron Man, Hulk | Enemies | 3 |
-| 📌 | Scarlet Witch | 4 | Captain Marvel, Ms. Marvel | Friends | 3 |
+| 📌 | Rhino | 3 | Spider-Man (Classic), Spider-Gwen | Enemies | 2 |
+| 📌 | Rhino | 4 | | | 3 |
+| 📌 | Rhino | 3 | Electro | Teammates | 2 |
+| 📌 | Rhino | 4 | | | 3 |
+| 📌 | Rocket Raccoon | 3 | Star-Lord, Groot | Friends | 2 |
+| 📌 | Rocket Raccoon | 4 | | | 3 |
+| 📌 | Rocket Raccoon | 3 | Ronan | Enemies | 2 |
+| 📌 | Rocket Raccoon | 4 | | | 3 |
+| 📌 | Rocket Raccoon | 3 | Gamora, Drax | Teammates | 2 |
+| 📌 | Rocket Raccoon | 4 | | | 3 |
+| 📌 | Rogue | 3 | Nightcrawler | Family | 2 |
+| 📌 | Rogue | 4 | | | 3 |
+| 📌 | Rogue | 3 | Gambit | Romance | 2 |
+| 📌 | Rogue | 4 | | | 3 |
+| 📌 | Rogue | 3 | Ms. Marvel | Rivals | 2 |
+| 📌 | Rogue | 4 | | | 3 |
+| 📌 | Rogue | 4 | Deadpool | Mutant Agenda | 3 |
+| 📌 | Ronan | 3 | Iron Man | Enemies | 2 |
+| 📌 | Ronan | 4 | Iron Man, Hulk | Enemies | 3 |
+| 📌 | Ronan | 5 | | | 3 |
+| 📌 | Ronan | 3 | Gamora, Black Bolt | Rivals | 2 |
+| 📌 | Ronan | 4 | | | 3 |
+| 📌 | Scarlet Witch | 3 | Captain Marvel, Ms. Marvel | Friends | 2 |
+| 📌 | Scarlet Witch | 4 | | | 3 |
 | 📌 | Scarlet Witch | 4 | Phoenix | Enemies | 3 |
-| 📌 | Scarlet Witch | 4 | Vision | Romance | 3 |
-| 📌 | Scarlet Witch | 4 | Ant-Man | Teammates | 3 |
-| 📌 | Spider-Man (Classic) | 4 | Captain America | Friends | 3 |
-| 📌 | Spider-Man (Classic) | 4 | Electro | Enemies | 3 |
-| 📌 | Spider-Man (Classic) | 4 | Wolverine | Friends (2) | 2 |
-| 📌 | Spider-Man (Classic) | 4 | Hawkeye | Friends (3) | 2 |
-| 📌 | Spider-Man (Symbiote) | 4 | Storm | Friends | 3 |
-| 📌 | Spider-Man (Symbiote) | 4 | Electro | Enemies | 3 |
-| 📌 | Spider-Man (Symbiote) | 4 | Agent Venom | Family | 3 |
-| 📌 | Superior Iron Man | 4 | Captain America | Enemies | 3 |
-| 📌 | Superior Iron Man | 4 | Thor | Teammates | 3 |
-| 📌 | Superior Iron Man | 4 | Daredevil (Classic) | Rivals | 3 |
+| 📌 | Scarlet Witch | 3 | Vision | Romance | 2 |
+| 📌 | Scarlet Witch | 4 | | | 3 |
+| 📌 | Scarlet Witch | 3 | Ant-Man | Teammates | 2 |
+| 📌 | Scarlet Witch | 4 | | | 3 |
+| 📌 | She-Hulk | 3 | Daredevil (Classic), Daredevil | Legal Defense | 2 |
+| 📌 | She-Hulk | 4 | | | 3 |
+| 📌 | She-Hulk | 3 | Hulk | Family | 2 |
+| 📌 | She-Hulk | 4 | | | 3 |
+| 📌 | She-Hulk | 3 | Superior Iron Man | Romance | 2 |
+| 📌 | She-Hulk | 4 | | | 3 |
+| 📌 | She-Hulk | 4 | Ms. Marvel (Kamala Khan) | Teammates | 3 |
+| 📌 | Spider-Gwen | 3 | Rhino, Daredevil (Classic) | Enemies | 2 |
+| 📌 | Spider-Gwen | 4 | | | 3 |
+| 📌 | Spider-Gwen | 3 | Spider-Man (Classic) | Romance | 2 |
+| 📌 | Spider-Gwen | 4 | | | 3 |
+| 📌 | Spider-Gwen | 4 | Punisher | Rivals | 3 |
+| 📌 | Spider-Man (Classic) | 3 | Captain America | Friends | 2 |
+| 📌 | Spider-Man (Classic) | 4 | | | 3 |
+| 📌 | Spider-Man (Classic) | 3 | Electro | Enemies | 2 |
+| 📌 | Spider-Man (Classic) | 4 | | | 3 |
+| 📌 | Spider-Man (Classic) | 3 | Wolverine | Friends (2) | 2 |
+| 📌 | Spider-Man (Classic) | 4 | | | 2 |
+| 📌 | Spider-Man (Classic) | 3 | Hawkeye | Friends (3) | 2 |
+| 📌 | Spider-Man (Classic) | 4 | | | 2 |
+| 📌 | Spider-Man (Miles Morales) | 3 | Venom | Nemesis | 2 |
+| 📌 | Spider-Man (Miles Morales) | 4 | | | 3 |
+| 📌 | Spider-Man (Miles Morales) | 3 | Spider-Gwen | Teammates | 2 |
+| 📌 | Spider-Man (Miles Morales) | 4 | | | 3 |
+| 📌 | Spider-Man (Miles Morales) | 4 | Electro, Iron Patriot | Enemies | 3 |
+| 📌 | Spider-Man (Symbiote) | 3 | Storm | Friends | 2 |
+| 📌 | Spider-Man (Symbiote) | 4 | | | 3 |
+| 📌 | Spider-Man (Symbiote) | 3 | Electro | Enemies | 2 |
+| 📌 | Spider-Man (Symbiote) | 4 | | | 3 |
+| 📌 | Spider-Man (Symbiote) | 3 | Agent Venom | Family | 2 |
+| 📌 | Spider-Man (Symbiote) | 4 | | | 3 |
+| 📌 | Star-Lord | 3 | Rocket Raccoon, Groot | Friends | 2 |
+| 📌 | Star-Lord | 4 | | | 3 |
+| 📌 | Star-Lord | 5 | | | 3 |
+| 📌 | Star-Lord | 3 | Drax, Gamora | Teammates | 2 |
+| 📌 | Star-Lord | 4 | | | 3 |
+| 📌 | Star-Lord | 5 | | | 3 |
+| 📌 | Storm | 3 | Magik | Friends | 3 |
+| 📌 | Storm | 4 | | | 3 |
+| 📌 | Storm | 4 | Magneto, Magneto (Marvel Now!) | Enemies | 3 |
+| 📌 | Storm | 3 | Black Panther | Romance | 2 |
+| 📌 | Storm | 4 | | | 3 |
+| 📌 | Storm | 3 | Cyclops (New Xavier School), Cylcops (Blue Team) | Teammates | 2 |
+| 📌 | Storm | 4 | | | 3 |
+| 📌 | Superior Iron Man | 3 | Captain America | Enemies | 2 |
+| 📌 | Superior Iron Man | 4 | | | 3 |
+| 📌 | Superior Iron Man | 3 | Thor | Teammates | 2 |
+| 📌 | Superior Iron Man | 4 | | | 3 |
+| 📌 | Superior Iron Man | 3 | Daredevil (Classic) | Rivals | 2 |
+| 📌 | Superior Iron Man | 4 | | | 3 |
 | ❌ | Thanos | | | | |
 | 📌 | Thor | 4 | Dr. Strange, Iron Man| Friends | 3 |
 | 📌 | Thor | 4 | Juggernaut | Enemies | 3 |
