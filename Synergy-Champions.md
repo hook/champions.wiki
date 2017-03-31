@@ -180,23 +180,68 @@
 | 📌 | Hawkeye | 4 | Hulk, Iron Man, Moon Knight | | 3 |
 | 📌 | Hawkeye | 3 | Scarlet Witch | Romance | 2 |
 | 📌 | Hawkeye | 4 | | | 3 |
+| 📌 | Howard the Duck | 3 | She-Hulk, Rocket Raccoon | Friends | 2 |
 | ✅ | Hood | 4 | Dormammu| Dark Empowerment| 3 |
-| 📌 | Hulkbuster | 5 | Ultron | Enemies | 3 |
+| 📌 | Hulk | 3 | Hawkeye | Friends | 2 |
+| 📌 | Hulk | 4 | | | 3 |
+| 📌 | Hulk | 3 | Abomination | Enemies | 2 |
+| 📌 | Hulk | 4 | | | 3 |
+| 📌 | Hulk | 3 | Thor | Rivals | 2 |
+| 📌 | Hulk | 4 | | | 3 |
+| 📌 | Hulkbuster | 4 | Ultron | Enemies | 3 |
+| 📌 | Hulkbuster | 5 | | | 3 |
+| 📌 | Hulkbuster | 3 | Iron Man, Superior Iron Man | Family | 2 |
+| 📌 | Hulkbuster | 4 | | | 3 |
 | 📌 | Hulkbuster | 5 | Iron Man | Family | 2 |
 | 📌 | Hulkbuster | 5 | Superior Iron Man | Family | 3 |
-| 📌 | Hulkbuster | 5 | Hulk, Yellowjacket | Rivals | 3 |
-| ❌ | Hyperion | | | | |
-| 📌 | Iron Fist | 4 | Luke Cage, She-Hulk | Heroes for Hire | 3 |
+| 📌 | Hulkbuster | 3 | Hulk, Yellowjacket | Rivals | 2 |
+| 📌 | Hulkbuster | 4 | | | 3 |
+| 📌 | Hulkbuster | 5 | | | 3 |
+| 📌 | Hyperion | 3 | Thor | Friends | 2 |
+| 📌 | Hyperion | 3 | Iron Man | Enemies | 2 |
+| 📌 | Iron Fist | 3 | Luke Cage, She-Hulk | Heroes for Hire | 2 |
+| 📌 | Iron Fist | 4 | | | 3 |
+| 📌 | Iron Fist | 3 | Dr. Strange, Black Panther | Friends | 2 |
 | 📌 | Iron Fist | 4 | Dr. Strange, Black Panther, Wolverine | Friends | 3 |
-| 📌 | Iron Man | 4 | Captain America | Friends | 3 |
-| 📌 | Iron Man | 4 | Ultron | Enemies | 3 |
+| 📌 | Iron Fist (Immortal) | 3 | Dr. Strange, Daredevil (Classic), Luke Cage | Friends | 2 |
+| 📌 | Iron Man | 3 | Captain America | Friends | 2 |
+| 📌 | Iron Man | 4 | | | 3 |
+| 📌 | Iron Man | 5 | | | 3 |
+| 📌 | Iron Man | 3 | Ultron | Enemies | 2 |
+| 📌 | Iron Man | 4 | | | 3 |
+| 📌 | Iron Man | 5 | | | 3 |
+| 📌 | Iron Man | 3 | Thor, War Machine | Teammates | 2 |
 | 📌 | Iron Man | 4 | Thor, War Machine, Thor (Jane Foster) | Teammates | 3 |
-| 📌 | Juggernaut | 4 | Colossus, Unstoppable Colossus, Hulk | Enemies | 3 |
-| 📌 | Juggernaut | 4 | Dr. Strange | Nemesis | 2 |
-| ❌ | Kamala Khan | | | | |
-| 📌 | Karnak | 4 | Magneto | Enemies | 3 |
-| 📌 | Karnak | 4 | Blackbolt | Family | 3 |
+| 📌 | Iron Man | 5 | | Teammates | 3 |
+| 📌 | Iron Patriot | 3 | Iron Man | Friends | 2 |
+| 📌 | Iron Patriot | 4 | | | 3 |
+| 📌 | Iron Patriot | 3 | Spider-Man (Classic) | Enemies | 2 |
+| 📌 | Iron Patriot | 4 | | | 3 |
+| 📌 | Iron Patriot | 3 | Captain America | Rivals | 2 |
+| 📌 | Iron Patriot | 4 | | | 3 |
+| 📌 | Joe Fixit | 3 | Wolverine | Friends | 2 |
+| 📌 | Joe Fixit | 4 | | | 3 |
+| 📌 | Joe Fixit | 3 | Moon Knight | Enemies | 2 |
+| 📌 | Joe Fixit | 4 | Moon Knight, Ms. Marvel | Enemies | 3 |
+| 📌 | Joe Fixit | 3 | Hulk | Nemesis | 2 |
+| 📌 | Joe Fixit | 4 | | | 3 |
+| 📌 | Juggernaut | 3 | Colossus, Unstoppable Colossus, Hulk | Enemies | 2 |
+| 📌 | Juggernaut | 4 | | | 3 |
+| 📌 | Juggernaut | 5 | | | 3 |
+| 📌 | Juggernaut | 3 | Dr. Strange | Nemesis | 1 |
+| 📌 | Juggernaut | 4 | | | 2 |
+| 📌 | Juggernaut | 5 | | | 2 |
+| 📌 | Karnak | 3 | Magneto | Enemies | 2 |
+| 📌 | Karnak | 4 | | | 3 |
+| 📌 | Karnak | 3 | Blackbolt | Family | 2 |
+| 📌 | Karnak | 4 | | | 3 |
+| 📌 | Karnak | 3 | Beast | Teammates | 2 |
 | 📌 | Karnak | 4 | Beast, Captain Marvel, Ms. Marvel | Teammates | 3 |
+| 📌 | Loki | 3 | Hulk, Red Hulk, Thor (Jane Foster) | Enemies | 2 |
+| 📌 | Loki | 4 | | | 3 |
+| 📌 | Loki | 3 | Thor | Family | 2 |
+| 📌 | Loki | 4 | | | 3 |
+| 📌 | Loki | 4 | Magneto, Magneto (Marvel Now!) | Masterminds | 2 |
 | 📌 | Magik | 4 | Storm | Friends | 3 |
 | 📌 | Magik | 5 | | | |
 | 📌 | Magik | 4 | Juggernaut | Enemies | 3 |
