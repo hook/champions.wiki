@@ -32,7 +32,8 @@
 | Rivals | 3 | | | 115 |
 | Romance | 2 | All | Gain {}% Power Gain | 4 |
 | Romance | 3 | | | 5 |
-| S.H.I.E.L.D Agents | 3 | All | Gain +{}% Ability Accuracy | 15 |
+| S.H.I.E.L.D Agents | 2 | All | Gain +{}% Ability Accuracy | 12 |
+| S.H.I.E.L.D Agents | 3 | | | 15 |
 | S.H.I.E.L.D Clearance | 3 | Quake, Black Widow | Gain +{}% Ability Accuracy, Duration, and Potency | 15 |
 | Skill Domination | 2 | Skill | Deal +{}% Bleed Damage | 20 |
 | Teammates | 1 | All | Gain {}% Perfect Block Chance | 3 |
