@@ -37,3 +37,4 @@
 | Teammates | 1 | All | Gain {}% Perfect Block Chance | 3 |
 | Teammates | 2 | | | 4 |
 | Teammates | 3 | | | 5 |
+| Thunderbolts | 1 | All | Take {}% less Special Damage | 5 |
