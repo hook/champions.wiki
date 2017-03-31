@@ -38,3 +38,4 @@
 | Teammates | 2 | | | 4 |
 | Teammates | 3 | | | 5 |
 | Thunderbolts | 1 | All | Take {}% less Special Damage | 5 |
+| Thunderbolts | 2 | | | 10 |
