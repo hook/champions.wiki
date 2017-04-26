@@ -476,6 +476,7 @@
 | 📌 | Wolverine | 4 | | | 3 |
 | 📌 | Wolverine | 3 | Cyclops (New Xavier School), Cyclops (Blue Team) | Rivals | 2 |
 | 📌 | Wolverine | 4 | | | 3 |
+| 📌 | Wolverine (X-23) | 2 | Wolverine, Old Man Logan | Family | 1 |
 | 📌 | Wolverine (X-23) | 3 | Wolverine, Old Man Logan | Family | 2 |
 | 📌 | Wolverine (X-23) | 4 | | | 3 |
 | 📌 | Wolverine (X-23) | 3 | Agent Venom | Teammates | 2 |
