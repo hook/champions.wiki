@@ -25,7 +25,7 @@
 | It's Complicated | 2 | All | Gain +{} Armor Rating & +{}% Power Gain | 35, 3 |
 | Legal Defense | 2 | All | Gain +{}% Stun Chance | 12 |
 | Legal Defense | 3 | All | | 15 |
-| Masterminds (Attack) | 3 | All | Gain +{}5 Attack once a Combo of 15 or more hits is reached | 15 |
+| Masterminds (Attack) | 3 | All | Gain +{}% Attack once a Combo of 15 or more hits is reached | 15 |
 | Masterminds (Energy) | 2 | All | Gain +{}% Energy Damage once a Combo of 15 or more hits is reached | 16 |
 | Mutant Agenda | 2 | Mutants | Gain +{}% Special Attack Damage | 10 |
 | Mutant Agenda | 3 | | | 12 |
