@@ -4,30 +4,69 @@
 
 | Status | Champion | Stars | Champion(s) to | Synergy | Rank|
 |:---:|---|:---:|---|---|:---:|
-| 📌 | Abomination | 3 | Rhino | Friends | 2 |
+| 📌 | Abomination | 2 | Rhino | Friends | 1 |
+| 📌 | Abomination | 3 | | | 2 |
 | 📌 | Abomination | 4 | | | 3 |
 | 📌 | Abomination | 3 | She-Hulk | Enemies | 2 |
-| 📌 | Abomination | 4 | She-Hulk, Red Hulk | | 3 |
+| 📌 | Abomination | 4 | | | 3 |
+| 📌 | Abomination | 4 | Red Hulk | Enemies | 3 |
 | 📌 | Abomination | 3 | Hulk | Nemesis | 1 |
 | 📌 | Abomination | 4 | | | 2 |
 | 📌 | Agent Venom | 3 | Spider-Man (Classic) | Idol | 2 |
 | 📌 | Agent Venom | 4 | | | 3 |
-| 📌 | Agent Venom | 3 | Venom, Venompool, Spider-Man (Symbiote) | Family | 2 |
+| 📌 | Agent Venom | 5 | | | 3 |
+| 📌 | Agent Venom | 3 | Venom, Venompool | Family | 2 |
 | 📌 | Agent Venom | 4 | | | 3 |
+| 📌 | Agent Venom | 5 | | | 3 |
+| 📌 | Agent Venom | 3 | Spider-Man (Symbiote) | Family | 2 |
+| 📌 | Agent Venom | 4 | | | 3 |
+| 📌 | Agent Venom | 5 | | | 3 |
 | 📌 | Agent Venom | 4 | Red Hulk, Groot | Teammates | 3 |
+| 📌 | Agent Venom | 5 | | | 3 |
+| 📌 | Angela | 3 | Star-Lord, Rocket Raccoon | Friends | 2 |
+| 📌 | Angela | 4 | | | 3 |
+| 📌 | Angela | 5 | | | 3 |
+| 📌 | Angela | 3 | Gamora, Groot | Friends | 2 |
+| 📌 | Angela | 4 | | | 3 |
+| 📌 | Angela | 5 | | | 3 |
+| 📌 | Angela | 4 | Thor | Family | 3 |
+| 📌 | Angela | 5 | | | 3 |
+| 📌 | Angela | 4 | Loki | Family | 3 |
+| 📌 | Angela | 5 | | | 3 |
 | 📌 | Ant-Man | 4 | Hulk | Friends | 3 |
 | 📌 | Ant-Man | 5 | | | 3 |
-| 📌 | Ant-Man | 3 | Yellowjacket | Nemesis | 3 |
+| 📌 | Ant-Man | 2 | Yellowjacket | Nemesis | 2 |
+| 📌 | Ant-Man | 3 | | | 3 |
 | 📌 | Ant-Man | 4 | | | 3 |
 | 📌 | Ant-Man | 5 | | | 3 |
-| 📌 | Ant-Man | 3 | Spider-Man (Classic), Iron Man | Teammates | 2 |
+| 📌 | Ant-Man | 3 | Spider-Man (Classic) | Teammates | 2 |
+| 📌 | Ant-Man | 4 | | | 3 |
+| 📌 | Ant-Man | 5 | | | 3 |
+| 📌 | Ant-Man | 2 | Iron Man | Teammates | 1 |
+| 📌 | Ant-Man | 3 | | | 2 |
 | 📌 | Ant-Man | 4 | | | 3 |
 | 📌 | Ant-Man | 5 | | | 3 |
 | 📌 | Archangel | 3 | Psylocke | Romance | 2 |
+| 📌 | Archangel | 4 | | | 3 |
+| 📌 | Archangel | 5 | | | 3 |
 | 📌 | Archangel | 3 | Phoenix, Beast | Mutant Agenda | 2 |
+| 📌 | Archangel | 4 | | | 3 |
+| 📌 | Archangel | 5 | | | 3 |
+| 📌 | Archangel | 4 | Iceman, Colossus | Mutant Agenda | 3 |
+| 📌 | Archangel | 5 | | | 3 |
+| 📌 | Archangel | 4 | Ghost Rider, Black Widow | Teammates | 3 |
+| 📌 | Archangel | 5 | | | 3 |
 | 📌 | Beast | 3 | Gambit | Friends | 2 |
+| 📌 | Beast | 4 | | | 3 |
+| 📌 | Beast | 5 | | | 3 |
 | 📌 | Beast | 3 | Iron Patriot | Enemies | 2 |
+| 📌 | Beast | 4 | | | 3 |
+| 📌 | Beast | 5 | | | 3 |
+| 📌 | Beast | 4 | Superior Iron Man, Black Panther | Masterminds (Attack) | 3 |
+| 📌 | Beast | 5 | | | 3 |
 | 📌 | Beast | 3 | Nightcrawler, Colossus | Mutant Agenda | 2 |
+| 📌 | Beast | 4 | | | 3 |
+| 📌 | Beast | 5 | | | 3 |
 | ✅ | Black Bolt | 2 | Ms. Marvel (Kamala Khan), Ronan | Cosmic Supremacy | 1 |
 | ✅ | Black Bolt | 3 | | | 2 |
 | ✅ | Black Bolt | 4 | | | 3 |
