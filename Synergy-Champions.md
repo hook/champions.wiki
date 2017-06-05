@@ -207,41 +207,78 @@
 | 📌 | Cyclops (New Xavier School) | 3 | | | 2 |
 | 📌 | Cyclops (New Xavier School) | 4 | | | 2 |
 | 📌 | Cyclops (New Xavier School) | 5 | | | 3 |
-| 📌 | Daredevil | 3 | Elektra | Romance | 2 |
+| 📌 | Daredevil | 2 | Elektra | Romance | 1 |
+| 📌 | Daredevil | 3 | | | 2 |
 | 📌 | Daredevil | 4 | | | 3 |
+| 📌 | Daredevil | 5 | | | 3 |
 | 📌 | Daredevil | 3 | Luke Cage | Teammates | 1 |
 | 📌 | Daredevil | 4 | | | 2 |
-| 📌 | Daredevil | 3 | Punisher | Rivals | 2 |
+| 📌 | Daredevil | 5 | | | 3 |
+| 📌 | Daredevil | 2 | Punisher | Rivals | 1 |
+| 📌 | Daredevil | 3 | | | 2 |
 | 📌 | Daredevil | 4 | | | 3 |
-| 📌 | Daredevil (Classic) | 3 | Black Widow, Elektra | Romance | 2 |
+| 📌 | Daredevil | 5 | | | 3 |
+| 📌 | Daredevil (Classic) | 3 | Black Widow | Romance | 2 |
 | 📌 | Daredevil (Classic) | 4 | | | 3 |
 | 📌 | Daredevil (Classic) | 3 | Superior Iron Man | Rivals | 2 |
 | 📌 | Daredevil (Classic) | 4 | | | 3 |
+| 📌 | Daredevil (Classic) | 3 | Elektra | Romance | 2 |
+| 📌 | Daredevil (Classic) | 4 | | | 3 |
+| 📌 | Deadpool | 2 | Punisher | Teammates | 1 |
+| 📌 | Deadpool | 3 | | | 2 |
+| 📌 | Deadpool | 4 | | | 3 |
 | 📌 | Deadpool | 3 | Rhino | Enemies | 2 |
+| 📌 | Deadpool | 4 | | | 3 |
 | 📌 | Deadpool | 3 | Wolverine, Old Man Logan | Family | 1 |
-| 📌 | Deadpool | 3 | Punisher | Teammates | 2 |
+| 📌 | Deadpool | 4 | | | 2 |
 | 📌 | Deadpool (X-Force) | 4 | Magneto (Marvel Now!) | Friends | 3 |
-| 📌 | Deadpool (X-Force) | 3 | Moon Knight, Deadpool | Rivals | 2 |
+| 📌 | Deadpool (X-Force) | 2 | Moon Knight | Rivals | 2 |
+| 📌 | Deadpool (X-Force) | 3 | | | 2 |
 | 📌 | Deadpool (X-Force) | 4 | | | 3 |
-| 📌 | Dormammu | 3 | Hood | Inseparable | 2 |
-| ✅ | Dormammu | 4 | | | 3 |
-| 📌 | Dormammu | 3 | Dr. Strange | Nemesis | 2 |
-| ❌ | Dormammu | 4 | Guillotine | Inseparable | 3 |
-| 📌 | Dr. Strange | 3 | Thor, Wolverine (X-23), Spider-Man (Classic) | Friends | 2 |
-| 📌 | Dr. Strange | 4 | | | 3 |
-| 📌 | Dr. Strange | 3 | Scarlet Witch, Black Bolt | Teammates | 2 |
-| 📌 | Dr. Strange | 4 | | | 3 |
-| 📌 | Dr. Voodoo | 4 | Winter Soldier | Friends | 3 |
-| 📌 | Dr. Voodoo | 4 | Guillotine | Enemies | 3 |
-| 📌 | Dr. Voodoo | 3 | Rogue | Teammates | 2 |
-| 📌 | Dr. Voodoo | 4 | | | 3 |
-| 📌 | Dr. Voodoo | 3 | Dr. Strange | Rivals | 2 |
-| 📌 | Dr. Voodoo | 4 | | | 3 |
+| 📌 | Deadpool (X-Force) | 3 | Deadpool | Rivals | 2 |
+| 📌 | Deadpool (X-Force) | 4 | | | 3 |
+| 📌 | Doctor Strange | 3 | Thor, Wolverine (X-23) | Friends | 2 |
+| 📌 | Doctor Strange | 4 | | | 3 |
+| 📌 | Doctor Strange | 3 | Spider-Man (Classic) | Friends | 2 |
+| 📌 | Doctor Strange | 4 | | | 3 |
+| 📌 | Doctor Strange | 2 | Scarlet Witch | Teammates | 1 |
+| 📌 | Doctor Strange | 3 | | | 2 |
+| 📌 | Doctor Strange | 4 | | | 3 |
+| 📌 | Doctor Strange | 3 | Black Bolt | Teammates | 2 |
+| 📌 | Doctor Strange | 4 | | | 3 |
+| 📌 | Doctor Voodoo | 4 | Winter Soldier | Friends | 3 |
+| 📌 | Doctor Voodoo | 5 | | | 3 |
+| 📌 | Doctor Voodoo | 4 | Guillotine | Enemies | 3 |
+| 📌 | Doctor Voodoo | 5 | | | 3 |
+| 📌 | Doctor Voodoo | 3 | Rogue | Teammates | 2 |
+| 📌 | Doctor Voodoo | 4 | | | 3 |
+| 📌 | Doctor Voodoo | 5 | | | 3 |
+| 📌 | Doctor Voodoo | 3 | Doctor Strange | Rivals | 2 |
+| 📌 | Doctor Voodoo | 4 | | | 3 |
+| 📌 | Doctor Voodoo | 5 | | | 3 |
+| 📌 | Dormammu | 3 | The Hood | Inseparable | 2 |
+| 📌 | Dormammu | 4 | | | 3 |
+| 📌 | Dormammu | 5 | | | 3 |
+| 📌 | Dormammu | 4 | Mordo | Dark Empowerment | 3 |
+| 📌 | Dormammu | 5 | | | 3 |
+| 📌 | Dormammu | 4 | Doctor Voodoo | Enemies | 3 |
+| 📌 | Dormammu | 5 | | | 3 |
+| 📌 | Dormammu | 3 | Doctor Strange | Nemesis | 2 |
+| 📌 | Dormammu | 4 | | | 3 |
+| 📌 | Dormammu | 5 | | | 3 |
 | 📌 | Drax | 4 | Ronan | Enemies | 3 |
-| 📌 | Drax | 3 | Star-Lord, Agent Venom | Teammates | 2 |
+| 📌 | Drax | 5 | | | 3 |
+| 📌 | Drax | 2 | Star-Lord | Teammates | 1 |
+| 📌 | Drax | 3 | | | 2 |
 | 📌 | Drax | 4 | | | 3 |
-| 📌 | Drax | 3 | Gamora | Rivals | 2 |
+| 📌 | Drax | 5 | | | 3 |
+| 📌 | Drax | 3 | Agent Venom | Teammates | 2 |
 | 📌 | Drax | 4 | | | 3 |
+| 📌 | Drax | 5 | | | 3 |
+| 📌 | Drax | 2 | Gamora | Rivals | 1 |
+| 📌 | Drax | 3 | | | 2 |
+| 📌 | Drax | 4 | | | 3 |
+| 📌 | Drax | 5 | | | 3 |
 | 📌 | Electro | 3 | Rhino | Friends | 2 |
 | 📌 | Electro | 4 | | | 3 |
 | 📌 | Electro | 4 | Spider-Man (Miles Morales) | Enemies | 3 |
