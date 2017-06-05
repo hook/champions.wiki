@@ -83,57 +83,130 @@
 | 📌 | Black Panther | 3 | Storm | Romance | 2 |
 | 📌 | Black Panther | 4 | | | 3 |
 | 📌 | Black Panther | 5 | | | 3 |
-| 📌 | Black Panther | 3 | Iron Fist, Iron Fist (Immortal) | Rivals | 2 |
+| 📌 | Black Panther | 2 | Iron Fist, Iron Fist (Immortal) | Rivals | 1 |
+| 📌 | Black Panther | 3 | | | 2 |
 | 📌 | Black Panther | 4 | | | 3 |
 | 📌 | Black Panther | 5 | | | 3 |
 | 📌 | Black Panther (Civil War) | 3 | Vision (Age of Ultron), Black Widow | Friends | 2 |
+| 📌 | Black Panther (Civil War) | 4 | | | 3 |
+| 📌 | Black Panther (Civil War) | 5 | | | 3 |
 | 📌 | Black Panther (Civil War) | 3 | Winter Soldier | Nemesis | 2 |
+| 📌 | Black Panther (Civil War) | 4 | | | 3 |
+| 📌 | Black Panther (Civil War) | 5 | | | 3 |
 | 📌 | Black Panther (Civil War) | 3 | Ant-Man | Rivals | 2 |
+| 📌 | Black Panther (Civil War) | 4 | | | 3 |
+| 📌 | Black Panther (Civil War) | 5 | | | 3 |
 | 📌 | Black Panther (Civil War) | 3 | Hawkeye, Black Panther | Skill Domination | 2 |
-| 📌 | Black Widow | 3 | Captain Marvel, Ms. Marvel | Friends | 2 |
+| 📌 | Black Panther (Civil War) | 4 | | | 3 |
+| 📌 | Black Panther (Civil War) | 5 | | | 3 |
+| 📌 | Black Widow | 2 | Captain Marvel, Ms. Marvel | Friends | 1 |
+| 📌 | Black Widow | 3 | | | 2 |
 | 📌 | Black Widow | 4 | | | 3 |
-| 📌 | Black Widow | 3 | Winter Soldier, Hawkeye | Romance | 2 |
+| 📌 | Black Widow | 2 | Winter Soldier | Romance | 1 |
+| 📌 | Black Widow | 3 | | | 2 |
+| 📌 | Black Widow | 4 | | | 3 |
+| 📌 | Black Widow | 3 | Hawkeye | Romance | 2 |
 | 📌 | Black Widow | 4 | | | 3 |
 | 📌 | Black Widow | 3 | Hulk, Hulkbuster | Avengers | 2 |
 | 📌 | Black Widow | 4 | | | 3 |
-| 📌 | Cable | 3 | Cyclops (New Xavier School), Cyclops (Blue Team), Phoenix | Family | 2 |
-| 📌 | Captain America | 3 | Spider-Man (Classic), Spider-Man (Symbiote), Winter Soldier | Friends | 2 |
+| 📌 | Cable | 3 | Cyclops (New Xavier School), Cyclops (Blue Team) | Family | 2 |
+| 📌 | Cable | 4 | | | 3 |
+| 📌 | Cable | 5 | | | 3 | 
+| 📌 | Cable | 3 | Phoenix | Family | 2 |
+| 📌 | Cable | 4 | | | 3 |
+| 📌 | Cable | 5 | | | 3 | 
+| 📌 | Cable | 4 | Deadpool, Deadpool (X-Force) | Enemies | 3 |
+| 📌 | Cable | 5 | | | 3 | 
+| 📌 | Cable | 4 | Rogue | Teammates | 3 |
+| 📌 | Cable | 5 | | | 3 |
+| 📌 | Captain America | 2 | Spider-Man (Classic), Spider-Man (Symbiote) | Friends | 1 |
+| 📌 | Captain America | 3 | | | 2 |
 | 📌 | Captain America | 4 | | | 3 |
-| 📌 | Captain America | 3 | Superior Iron Man, Iron Man | Enemies | 2 |
+| 📌 | Captain America | 5 | | | 3 |
+| 📌 | Captain America | 3 | Winter Soldier | Friends | 2 |
 | 📌 | Captain America | 4 | | | 3 |
-| 📌 | Captain America (WWII) | 3 | Winter Soldier, Wolverine, Guillotine | Friends | 2 |
-| 📌 | Captain America (WWII) | 4 | Winter Soldier, Wolverine, Guillotine | | 3 |
-| 📌 | Captain Marvel | 3 | Captain America, Gamora, Iron Man | Friends | 2 |
+| 📌 | Captain America | 5 | | | 3 |
+| 📌 | Captain America | 2 | Superior Iron Man | Enemies | 1 |
+| 📌 | Captain America | 3 | | | 2 |
+| 📌 | Captain America | 4 | | | 3 |
+| 📌 | Captain America | 5 | | | 3 |
+| 📌 | Captain America | 2 | Iron Man | Enemies | 1 |
+| 📌 | Captain America | 3 | | | 2 |
+| 📌 | Captain America | 4 | | | 3 |
+| 📌 | Captain America | 5 | | | 3 |
+| 📌 | Captain America (WWII) | 2 | Winter Soldier | Friends | 1 |
+| 📌 | Captain America (WWII) | 3 | | | 2 |
+| 📌 | Captain America (WWII) | 4 | | | 3 |
+| 📌 | Captain America (WWII) | 2 | Wolverine | Friends | 1 |
+| 📌 | Captain America (WWII) | 3 | | | 2 |
+| 📌 | Captain America (WWII) | 4 | | | 3 |
+| 📌 | Captain America (WWII) | 3 | Guillotine | Friends | 2 |
+| 📌 | Captain America (WWII) | 4 | | | 3 |
+| 📌 | Captain Marvel | 3 | Captain America | Friends | 2 |
 | 📌 | Captain Marvel | 4 | | | 3 |
+| 📌 | Captain Marvel | 5 | | | 3 |
+| 📌 | Captain Marvel | 3 | Gamora | Friends | 2 |
+| 📌 | Captain Marvel | 4 | | | 3 |
+| 📌 | Captain Marvel | 5 | | | 3 |
+| 📌 | Captain Marvel | 3 | Iron Man | Friends | 2 |
+| 📌 | Captain Marvel | 4 | | | 3 |
+| 📌 | Captain Marvel | 5 | | | 3 |
 | 📌 | Captain Marvel | 4 | Wolverine | Romance | 3 |
-| 📌 | Civil Warrior | 3 | Winter Soldier, Falcon | Friends | 2 |
+| 📌 | Captain Marvel | 5 | | | 3 |
+| 📌 | Civil Warrior | 3 | Winter Soldier | Friends | 2 |
 | 📌 | Civil Warrior | 4 | | | 3 |
+| 📌 | Civil Warrior | 5 | | | 3 |
+| 📌 | Civil Warrior | 3 | Falcon | Friends | 2 |
+| 📌 | Civil Warrior | 4 | | | 3 |
+| 📌 | Civil Warrior | 5 | | | 3 |
 | 📌 | Civil Warrior | 3 | Guillotine | Teammates | 2 |
 | 📌 | Civil Warrior | 4 | | | 3 |
+| 📌 | Civil Warrior | 5 | | | 3 |
 | 📌 | Civil Warrior | 4 | Iron Man, Hulkbuster | Rivals | 3 |
+| 📌 | Civil Warrior | 5 | | | 3 |
 | 📌 | Colossus | 3 | Wolverine, Old Man Logan | Friends | 2 |
 | 📌 | Colossus | 4 | | | 3 |
-| 📌 | Colossus | 3 | Juggernaut | Enemies | 2 |
+| 📌 | Colossus | 5 | | | 3 |
+| 📌 | Colossus | 2 | Juggernaut | Enemies | 1 |
+| 📌 | Colossus | 3 | | | 2 |
 | 📌 | Colossus | 4 | | | 3 |
+| 📌 | Colossus | 5 | | | 3 |
 | 📌 | Colossus | 3 | Magik | Family | 1 |
 | 📌 | Colossus | 4 | | | 2 |
-| 📌 | Crossbones | 3 | Captain America, Captain America (WWII), Falcon | Enemies | 2 |
+| 📌 | Colossus | 5 | | | 2 |
+| 📌 | Crossbones | 3 | Captain America, Captain America (WWII) | Enemies | 2 |
 | 📌 | Crossbones | 4 | | | 3 |
+| 📌 | Crossbones | 5 | | | 3 |
+| 📌 | Crossbones | 3 | Falcon | Enemies | 2 |
+| 📌 | Crossbones | 4 | | | 3 |
+| 📌 | Crossbones | 5 | | | 3 |
 | 📌 | Crossbones | 3 | Winter Soldier | Rivals | 2 |
-| 📌 | Crossbones | 4 | Winter Soldier, Black Widow | Rivals | 3 |
+| 📌 | Crossbones | 4 | | | 3 |
+| 📌 | Crossbones | 5 | | | 3 |
+| 📌 | Crossbones | 4 | Black Widow | Rivals | 3 |
+| 📌 | Crossbones | 5 | | | 3 |
 | 📌 | Cyclops (Blue Team) | 3 | Magneto | Nemesis | 1 |
 | 📌 | Cyclops (Blue Team) | 4 | | | 2 |
+| 📌 | Cyclops (Blue Team) | 5 | | | 3 |
 | 📌 | Cyclops (Blue Team) | 4 | Phoenix | Romance | 3 |
+| 📌 | Cyclops (Blue Team) | 5 | | | 3 |
 | 📌 | Cyclops (Blue Team) | 3 | Storm | Teammates | 1 |
 | 📌 | Cyclops (Blue Team) | 4 | | | 2 |
+| 📌 | Cyclops (Blue Team) | 5 | | | 3 |
 | 📌 | Cyclops (Blue Team) | 3 | Colossus, Wolverine | Mutant Agenda | 2 |
 | 📌 | Cyclops (Blue Team) | 4 | | | 3 |
-| 📌 | Cyclops (New Xavier School) | 3 | Magento | Nemesis | 1 |
+| 📌 | Cyclops (Blue Team) | 5 | | | 3 |
+| 📌 | Cyclops (New Xavier School) | 3 | Magneto | Nemesis | 1 |
 | 📌 | Cyclops (New Xavier School) | 4 | | | 2 |
-| 📌 | Cyclops (New Xavier School) | 3 | Wolverine | Rivals | 2 |
+| 📌 | Cyclops (New Xavier School) | 5 | | | 3 |
+| 📌 | Cyclops (New Xavier School) | 2 | Wolverine | Rivals | 1 |
+| 📌 | Cyclops (New Xavier School) | 3 | | | 2 |
 | 📌 | Cyclops (New Xavier School) | 4 | | | 3 |
-| 📌 | Cyclops (New Xavier School) | 3 | Storm, Colossus | Mutant Agenda | 2 |
+| 📌 | Cyclops (New Xavier School) | 5 | | | 3 |
+| 📌 | Cyclops (New Xavier School) | 2 | Storm, Colossus | Mutant Agenda | 1 |
+| 📌 | Cyclops (New Xavier School) | 3 | | | 2 |
 | 📌 | Cyclops (New Xavier School) | 4 | | | 2 |
+| 📌 | Cyclops (New Xavier School) | 5 | | | 3 |
 | 📌 | Daredevil | 3 | Elektra | Romance | 2 |
 | 📌 | Daredevil | 4 | | | 3 |
 | 📌 | Daredevil | 3 | Luke Cage | Teammates | 1 |
