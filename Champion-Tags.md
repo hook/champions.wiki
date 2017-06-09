@@ -1,4 +1,4 @@
- -  **Tags:** Wrap each tag with a `` `#` ``.
+ -  **Tags**: Wrap each tag with a `` `#` ``.
 
 
 | Champion | Tags |
