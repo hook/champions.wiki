@@ -1,6 +1,6 @@
- -  `Status`: Use ✅ for complete (_I will do this when the app updates_), 📌 for ready to update, or ❌ for wrong
- -  `Champion(s) to` & `Synergy`: For duplicate values for the same team, please leave blank.
- -  `Synergy` & `Rank`: All synergy types/values reference [Synergy Effects](./Synergy-Effects)
+ -  **Status**: Use ✅ for complete (_I will do this when the app updates_), 📌 for ready to update, or ❌ for wrong
+ -  **Champion(s) to** & **Synergy**: For duplicate values for the same team, please leave blank.
+ -  **Synergy** & **Rank**: All synergy types/values reference [Synergy Effects](./Synergy-Effects)
 
 | Status | Champion | Stars | Champion(s) to | Synergy | Rank|
 |:---:|---|:---:|---|---|:---:|
