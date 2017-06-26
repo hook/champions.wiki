@@ -355,6 +355,9 @@
 | 📌 | Hyperion | 4 | | | 3 |
 | 📌 | Hyperion | 3 | Iron Man | Enemies | 2 |
 | 📌 | Hyperion | 4 | Iron Man, Doctor Strange | | 3 |
+| 📌 | Iceman | 3 | Magneto, Hyperion | Enemies | 2 |
+| 📌 | Iceman | 3 | Ghost Rider, Black Widow | Teammates | 2 |
+| 📌 | Iceman | 3 | Spider-Man (Classic) | Rivals | 2 |
 | 📌 | Iron Fist | 3 | Luke Cage, She-Hulk | Heroes for Hire | 2 |
 | 📌 | Iron Fist | 4 | | | 3 |
 | 📌 | Iron Fist | 3 | Dr. Strange, Black Panther | Friends | 2 |
