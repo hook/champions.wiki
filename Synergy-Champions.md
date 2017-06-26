@@ -334,6 +334,8 @@
 | 📌 | Hawkeye | 3 | Scarlet Witch | Romance | 2 |
 | 📌 | Hawkeye | 4 | | | 3 |
 | 📌 | Howard the Duck | 3 | She-Hulk, Rocket Raccoon | Friends | 2 |
+| 📌 | Howard the Duck | 4 | | | 3 |
+| 📌 | Howard the Duck | 4 | Ms. Marvel (Kamala Khan) | Teammates | 3 |
 | 📌 | Hulk | 3 | Hawkeye | Friends | 2 |
 | 📌 | Hulk | 4 | | | 3 |
 | 📌 | Hulk | 3 | Abomination | Enemies | 2 |
