@@ -153,6 +153,8 @@
 | 📌 | Captain Marvel | 5 | | | 3 |
 | 📌 | Captain Marvel | 4 | Wolverine | Romance | 3 |
 | 📌 | Captain Marvel | 5 | | | 3 |
+| 📌 | Carnage | 3 | Venom | Shared Genetic Memory | |
+| 📌 | Carnage | 3 | Deadpool, Deadpool (X-Force) | Enemies | 2 |
 | 📌 | Civil Warrior | 3 | Winter Soldier | Friends | 2 |
 | 📌 | Civil Warrior | 4 | | | 3 |
 | 📌 | Civil Warrior | 5 | | | 3 |
