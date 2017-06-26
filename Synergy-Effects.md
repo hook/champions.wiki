@@ -22,6 +22,7 @@
 | Idol | 3 | | | 4 |
 | Inseparable | 2 | All | Gain +{}% Special 3 Damage | 8 |
 | Inseparable | 3 | | | 9 |
+| It Ain't Easy | 2 | All | Gain +{} Block Penetration | 325 |
 | It's Complicated | 2 | All | Gain +{} Armor Rating & +{}% Power Gain | 35, 3 |
 | Legal Defense | 2 | All | Gain +{}% Stun Chance | 12 |
 | Legal Defense | 3 | All | | 15 |
