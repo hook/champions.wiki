@@ -312,6 +312,8 @@
 | 📌 | Gamora | 3 | Drax | Rivals | 2 |
 | 📌 | Gamora | 4 | | | 3 |
 | 📌 | Ghost Rider | 3 | Wolverine (X-23), Deadpool, Elektra | Teammates | 2 |
+| 📌 | Ghost Rider | 4 | | | 3 |
+| 📌 | Ghost Rider | 4 | Punisher | Rivals | 3 |
 | 📌 | Groot | 3 | Rocket Raccoon | Inseparable | 2 |
 | 📌 | Groot | 4 | | | 3 |
 | 📌 | Groot | 3 | Star-Lord | Friends | 2 |
