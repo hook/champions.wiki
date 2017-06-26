@@ -360,8 +360,10 @@
 | 📌 | Iceman | 3 | Spider-Man (Classic) | Rivals | 2 |
 | 📌 | Iron Fist | 3 | Luke Cage, She-Hulk | Heroes for Hire | 2 |
 | 📌 | Iron Fist | 4 | | | 3 |
+| 📌 | Iron Fist | 5 | | | 3 |
 | 📌 | Iron Fist | 3 | Dr. Strange, Black Panther | Friends | 2 |
 | 📌 | Iron Fist | 4 | Dr. Strange, Black Panther, Wolverine | Friends | 3 |
+| 📌 | Iron Fist | 5 | | | 3 |
 | 📌 | Iron Fist (Immortal) | 3 | Dr. Strange, Daredevil (Classic), Luke Cage | Friends | 2 |
 | 📌 | Iron Man | 3 | Captain America | Friends | 2 |
 | 📌 | Iron Man | 4 | | | 3 |
@@ -374,10 +376,13 @@
 | 📌 | Iron Man | 5 | | Teammates | 3 |
 | 📌 | Iron Patriot | 3 | Iron Man | Friends | 2 |
 | 📌 | Iron Patriot | 4 | | | 3 |
+| 📌 | Iron Patriot | 5 | | | 3 |
 | 📌 | Iron Patriot | 3 | Spider-Man (Classic) | Enemies | 2 |
 | 📌 | Iron Patriot | 4 | | | 3 |
+| 📌 | Iron Patriot | 5 | | | 3 |
 | 📌 | Iron Patriot | 3 | Captain America | Rivals | 2 |
 | 📌 | Iron Patriot | 4 | | | 3 |
+| 📌 | Iron Patriot | 5 | | | 3 |
 | 📌 | Joe Fixit | 3 | Wolverine | Friends | 2 |
 | 📌 | Joe Fixit | 4 | | | 3 |
 | 📌 | Joe Fixit | 3 | Moon Knight | Enemies | 2 |
@@ -396,6 +401,9 @@
 | 📌 | Karnak | 4 | | | 3 |
 | 📌 | Karnak | 3 | Beast | Teammates | 2 |
 | 📌 | Karnak | 4 | Beast, Captain Marvel, Ms. Marvel | Teammates | 3 |
+| 📌 | King Groot | 3 | Venom, Abomination | Friends | 2 |
+| 📌 | King Groot | 3 | Groot | Enemies | 1 |
+| 📌 | King Groot | 3 | Hulk | Enemies | 2 |
 | 📌 | Loki | 3 | Hulk, Red Hulk, Thor (Jane Foster) | Enemies | 2 |
 | 📌 | Loki | 4 | | | 3 |
 | 📌 | Loki | 3 | Thor | Family | 2 |
@@ -454,6 +462,9 @@
 | 📌 | Ms. Marvel (Kamala Khan) | 4 | | | 3 |
 | 📌 | Ms. Marvel (Kamala Khan) | 3 | Spider-Man (Miles Morales), Thor (Jane Foster) | Teammates | 2 |
 | 📌 | Ms. Marvel (Kamala Khan) | 4 | Spider-Man (Miles Morales), Thor (Jane Foster), Vision | Teammates | 3 |
+| 📌 | Nebula | 3 | Star-Lord, Rocket Raccoon, Drax | Enemies | 2 |
+| 📌 | Nebula | 3 | Thanos, Gamora | Family | 2 |
+| 📌 | Nebula | 3 | Gamora | Rivals | 1 |
 | 📌 | Nightcrawler | 3 | Beast | Friends | 2 |
 | 📌 | Nightcrawler | 4 | | | 3 |
 | 📌 | Nightcrawler | 3 | Juggernaut | Enemies | 2 |
@@ -510,6 +521,7 @@
 | 📌 | Ronan | 5 | | | 3 |
 | 📌 | Ronan | 3 | Gamora, Black Bolt | Rivals | 2 |
 | 📌 | Ronan | 4 | | | 3 |
+| 📌 | Ronan | 5 | | | 3 |
 | 📌 | Scarlet Witch | 3 | Captain Marvel, Ms. Marvel | Friends | 2 |
 | 📌 | Scarlet Witch | 4 | | | 3 |
 | 📌 | Scarlet Witch | 4 | Phoenix | Enemies | 3 |
@@ -646,3 +658,5 @@
 | 📌 | Yellowjacket | 4 | | | 3 |
 | 📌 | Yellowjacket | 3 | Ultron, Joe Fixit | Rivals | 2 |
 | 📌 | Yellowjacket | 4 | | | 3 |
+| 📌 | Yondu | 3 | Beast, Nightcrawler | It Ain't Easy | 2 |
+| 📌 | Yondu | 3 | Star-Lord | Rivals | 2 |
