@@ -352,7 +352,9 @@
 | 📌 | Hulkbuster | 4 | | | 3 |
 | 📌 | Hulkbuster | 5 | | | 3 |
 | 📌 | Hyperion | 3 | Thor | Friends | 2 |
+| 📌 | Hyperion | 4 | | | 3 |
 | 📌 | Hyperion | 3 | Iron Man | Enemies | 2 |
+| 📌 | Hyperion | 4 | Iron Man, Doctor Strange | | 3 |
 | 📌 | Iron Fist | 3 | Luke Cage, She-Hulk | Heroes for Hire | 2 |
 | 📌 | Iron Fist | 4 | | | 3 |
 | 📌 | Iron Fist | 3 | Dr. Strange, Black Panther | Friends | 2 |
