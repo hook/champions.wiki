@@ -39,6 +39,7 @@
 | S.H.I.E.L.D Agents | 2 | All | Gain +{}% Ability Accuracy | 12 |
 | S.H.I.E.L.D Agents | 3 | | | 15 |
 | S.H.I.E.L.D Clearance | 3 | Quake, Black Widow | Gain +{}% Ability Accuracy, Duration, and Potency | 15 |
+| Shared Genetic Memory | | Venom, Carnage | Gain +{} to their maximum number of Genetic Memory or Hyper Mutation Buffs | 1 |
 | Skill Domination | 2 | Skill | Deal +{}% Bleed Damage | 20 |
 | Teammates | 1 | All | Gain {}% Perfect Block Chance | 3 |
 | Teammates | 2 | | | 4 |
