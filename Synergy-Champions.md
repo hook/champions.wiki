@@ -314,12 +314,17 @@
 | 📌 | Ghost Rider | 3 | Wolverine (X-23), Deadpool, Elektra | Teammates | 2 |
 | 📌 | Ghost Rider | 4 | | | 3 |
 | 📌 | Ghost Rider | 4 | Punisher | Rivals | 3 |
+| 📌 | Green Goblin | 3 | Spider-Man (Classic), Spider-Man (Symbiote), Spider-Man (Miles Morales), Spider-Man (Stark Enhanced) | Seething Hatred | |
+| 📌 | Green Goblin | 3 | Iron Patriot | Split Personality | |
 | 📌 | Groot | 3 | Rocket Raccoon | Inseparable | 2 |
 | 📌 | Groot | 4 | | | 3 |
+| 📌 | Groot | 5 | | | 3 |
 | 📌 | Groot | 3 | Star-Lord | Friends | 2 |
 | 📌 | Groot | 4 | | | 3 |
+| 📌 | Groot | 5 | | | 3 |
 | 📌 | Groot | 3 | Drax | Teammates | 1 |
 | 📌 | Groot | 4 | Drax, Gamora | | 2 |
+| 📌 | Groot | 5 | | | 3 |
 | 📌 | Guillotine | 4 | Black Panther | Friends | 3 |
 | 📌 | Guillotine | 3 | Venom | Nemesis | 2 |
 | 📌 | Guillotine | 4 | | | 3 |
@@ -328,7 +333,11 @@
 | 📌 | Guillotine | 3 | Magik | Rivals | 2 |
 | 📌 | Guillotine | 4 | | | 3 |
 | 📌 | Gwenpool | 3 | Howard The Duck | Friends | 2 |
+| 📌 | Gwenpool | 4 | | | 3 |
+| 📌 | Gwenpool | 4 | Thor (Jane Foster) | Enemies | 3 |
+| 📌 | Gwenpool | 4 | Deadpool (X-Force), Deadpool | Idol | 3 |
 | 📌 | Gwenpool | 3 | Spider-Man (Symbiote) | Teammates | 2 |
+| 📌 | Gwenpool | 3 | | | 3 |
 | 📌 | Hawkeye | 3 | Iron Man, Moon Knight | Friends | 2 |
 | 📌 | Hawkeye | 4 | Hulk, Iron Man, Moon Knight | | 3 |
 | 📌 | Hawkeye | 3 | Scarlet Witch | Romance | 2 |
@@ -402,8 +411,11 @@
 | 📌 | Karnak | 3 | Beast | Teammates | 2 |
 | 📌 | Karnak | 4 | Beast, Captain Marvel, Ms. Marvel | Teammates | 3 |
 | 📌 | King Groot | 3 | Venom, Abomination | Friends | 2 |
+| 📌 | King Groot | 4 | | | 3 |
 | 📌 | King Groot | 3 | Groot | Enemies | 1 |
+| 📌 | King Groot | 4 | | | 2 |
 | 📌 | King Groot | 3 | Hulk | Enemies | 2 |
+| 📌 | King Groot | 4 | | | 3 |
 | 📌 | Loki | 3 | Hulk, Red Hulk, Thor (Jane Foster) | Enemies | 2 |
 | 📌 | Loki | 4 | | | 3 |
 | 📌 | Loki | 3 | Thor | Family | 2 |
@@ -495,8 +507,12 @@
 | 📌 | Quake | 3 | Karnak, Black Bolt | Rivals | 2 |
 | 📌 | Quake | 4 | | | 3 |
 | 📌 | Red Hulk | 3 | Elektra, Agent Venom | Thunderbolts | 1 |
+| 📌 | Red Hulk | 4 | | | 2 |
 | 📌 | Red Hulk | 3 | Abomination | Enemies | 1 |
+| 📌 | Red Hulk | 4 | | | 2 |
 | 📌 | Red Hulk | 3 | Hulk | Nemesis | 2 |
+| 📌 | Red Hulk | 4 | | | 3 |
+| 📌 | Red Hulk | 4 | Wolverine (X-23) | Teammates | 3 |
 | 📌 | Rhino | 3 | Abomination | Friends | 2 |
 | 📌 | Rhino | 4 | Abomination, Punisher | Friends | 3 |
 | 📌 | Rhino | 3 | Spider-Man (Classic), Spider-Gwen | Enemies | 2 |
@@ -560,6 +576,8 @@
 | 📌 | Spider-Man (Symbiote) | 4 | | | 3 |
 | 📌 | Spider-Man (Symbiote) | 3 | Agent Venom | Family | 2 |
 | 📌 | Spider-Man (Symbiote) | 4 | | | 3 |
+| 📌 | Spider-Man (Stark-Enhanced) | 3 | Vulture | Avengers Tryout | |
+| 📌 | Spider-Man (Stark-Enhanced) | 3 | Iron Man, Hulkbuster | Knowledge Share | |
 | 📌 | Star-Lord | 3 | Rocket Raccoon, Groot | Friends | 2 |
 | 📌 | Star-Lord | 4 | | | 3 |
 | 📌 | Star-Lord | 5 | | | 3 |
@@ -616,10 +634,13 @@
 | 📌 | Venom | 4 | | | 3 |
 | 📌 | Venompool | 3 | Venom | Inseparable | 2 |
 | 📌 | Venompool | 4 | | | 3 |
+| 📌 | Venompool | 5 | | | |
 | 📌 | Venompool | 3 | Deadpool | Friends | 2 |
-| 📌 | Venompool | 4 | Deadpool, Deadpool (X-Force) | Friends | 3 |
+| 📌 | Venompool | 4 | Deadpool, Deadpool (X-Force) | | 3 |
+| 📌 | Venompool | 5 | | | |
 | 📌 | Venompool | 3 | Agent Venom, Spider-Man (Symbiote) | Family | 2 |
 | 📌 | Venompool | 4 | | | 3 |
+| 📌 | Venompool | 5 | | | |
 | 📌 | Vision | 3 | Magneto | Enemies | 2 |
 | 📌 | Vision | 4 | | | 3 |
 | 📌 | Vision | 3 | Scarlet Witch | Romance | 2 |
@@ -632,6 +653,8 @@
 | 📌 | Vision (Age of Ultron) | 4 | | | 3 |
 | 📌 | Vision (Age of Ultron) | 3 | Iron Man | Family | 2 |
 | 📌 | Vision (Age of Ultron) | 4 | | | 3 |
+| 📌 | Vulture | 3 | Spider-Man (Stark-Enhanced) | Nemesis | 2 |
+| 📌 | Vulture | 3 | Electro | Teammates | 2 |
 | 📌 | War Machine | 3 | Hulkbuster | Friends | 2 |
 | 📌 | War Machine | 4 | | | 3 |
 | 📌 | War Machine | 3 | Hawkeye | Enemies | 2 |
