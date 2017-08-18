@@ -326,12 +326,16 @@
 | 📌 | Groot | 4 | Drax, Gamora | | 2 |
 | 📌 | Groot | 5 | | | 3 |
 | 📌 | Guillotine | 4 | Black Panther | Friends | 3 |
+| 📌 | Guillotine | 5 | | | 3 |
 | 📌 | Guillotine | 3 | Venom | Nemesis | 2 |
 | 📌 | Guillotine | 4 | | | 3 |
+| 📌 | Guillotine | 5 | | | 3 |
 | 📌 | Guillotine | 3 | Captain America (WWII) | Teammates | 2 |
 | 📌 | Guillotine | 4 | | | 3 |
+| 📌 | Guillotine | 5 | | | 3 |
 | 📌 | Guillotine | 3 | Magik | Rivals | 2 |
 | 📌 | Guillotine | 4 | | | 3 |
+| 📌 | Guillotine | 5 | | | 3 |
 | 📌 | Gwenpool | 3 | Howard The Duck | Friends | 2 |
 | 📌 | Gwenpool | 4 | | | 3 |
 | 📌 | Gwenpool | 4 | Thor (Jane Foster) | Enemies | 3 |
@@ -521,10 +525,13 @@
 | 📌 | Rhino | 4 | | | 3 |
 | 📌 | Rocket Raccoon | 3 | Star-Lord, Groot | Friends | 2 |
 | 📌 | Rocket Raccoon | 4 | | | 3 |
+| 📌 | Rocket Raccoon | 5 | | | 3 |
 | 📌 | Rocket Raccoon | 3 | Ronan | Enemies | 2 |
 | 📌 | Rocket Raccoon | 4 | | | 3 |
+| 📌 | Rocket Raccoon | 5 | | | 3 |
 | 📌 | Rocket Raccoon | 3 | Gamora, Drax | Teammates | 2 |
 | 📌 | Rocket Raccoon | 4 | | | 3 |
+| 📌 | Rocket Raccoon | 5 | | | 3 |
 | 📌 | Rogue | 3 | Nightcrawler | Family | 2 |
 | 📌 | Rogue | 4 | | | 3 |
 | 📌 | Rogue | 3 | Gambit | Romance | 2 |
@@ -577,7 +584,10 @@
 | 📌 | Spider-Man (Symbiote) | 3 | Agent Venom | Family | 2 |
 | 📌 | Spider-Man (Symbiote) | 4 | | | 3 |
 | 📌 | Spider-Man (Stark-Enhanced) | 3 | Vulture | Avengers Tryout | |
+| 📌 | Spider-Man (Stark-Enhanced) | 5 | | | |
 | 📌 | Spider-Man (Stark-Enhanced) | 3 | Iron Man, Hulkbuster | Knowledge Share | |
+| 📌 | Spider-Man (Stark-Enhanced) | 5 | | | |
+| 📌 | Spider-Man (Stark-Enhanced) | 5 | Ms. Marvel (Kamala Khan), Spider-Man (Miles Morales) | Contest Nodes | |
 | 📌 | Star-Lord | 3 | Rocket Raccoon, Groot | Friends | 2 |
 | 📌 | Star-Lord | 4 | | | 3 |
 | 📌 | Star-Lord | 5 | | | 3 |
@@ -619,12 +629,16 @@
 | 📌 | Ultron | 4 | | | 3 |
 | 📌 | Unstoppable Colossus | 3 | Wolverine, Old Man Logan | Friends | 2 |
 | 📌 | Unstoppable Colossus | 4 | | | 3 |
+| 📌 | Unstoppable Colossus | 5 | | | 3 |
 | 📌 | Unstoppable Colossus | 3 | Magik | Family | 2 |
 | 📌 | Unstoppable Colossus | 4 | | | 3 |
+| 📌 | Unstoppable Colossus | 5 | | | 3 |
 | 📌 | Unstoppable Colossus | 3 | Cyclops (New Xavier School) | Teammates | 2 |
 | 📌 | Unstoppable Colossus | 4 | | | 3 |
+| 📌 | Unstoppable Colossus | 5 | | | 3 |
 | 📌 | Unstoppable Colossus | 3 | Juggernaut | Rivals | 2 |
 | 📌 | Unstoppable Colossus | 4 | | | 3 |
+| 📌 | Unstoppable Colossus | 5 | | | 3 |
 | 📌 | Venom | 3 | Spider-Man (Classic) | Nemesis | 2 |
 | 📌 | Venom | 4 | | | 3 |
 | 📌 | Venom | 3 | Spider-Man (Symbiote) | Family | 1 |
@@ -634,13 +648,13 @@
 | 📌 | Venom | 4 | | | 3 |
 | 📌 | Venompool | 3 | Venom | Inseparable | 2 |
 | 📌 | Venompool | 4 | | | 3 |
-| 📌 | Venompool | 5 | | | |
+| 📌 | Venompool | 5 | | | 3 |
 | 📌 | Venompool | 3 | Deadpool | Friends | 2 |
 | 📌 | Venompool | 4 | Deadpool, Deadpool (X-Force) | | 3 |
-| 📌 | Venompool | 5 | | | |
+| 📌 | Venompool | 5 | | | 3 |
 | 📌 | Venompool | 3 | Agent Venom, Spider-Man (Symbiote) | Family | 2 |
 | 📌 | Venompool | 4 | | | 3 |
-| 📌 | Venompool | 5 | | | |
+| 📌 | Venompool | 5 | | | 3 |
 | 📌 | Vision | 3 | Magneto | Enemies | 2 |
 | 📌 | Vision | 4 | | | 3 |
 | 📌 | Vision | 3 | Scarlet Witch | Romance | 2 |
@@ -672,10 +686,12 @@
 | 📌 | Wolverine | 3 | Cyclops (New Xavier School), Cyclops (Blue Team) | Rivals | 2 |
 | 📌 | Wolverine | 4 | | | 3 |
 | 📌 | Wolverine (X-23) | 2 | Wolverine, Old Man Logan | Family | 1 |
-| 📌 | Wolverine (X-23) | 3 | Wolverine, Old Man Logan | Family | 2 |
+| 📌 | Wolverine (X-23) | 3 | | | 2 |
 | 📌 | Wolverine (X-23) | 4 | | | 3 |
+| 📌 | Wolverine (X-23) | 5 | | | 3 |
 | 📌 | Wolverine (X-23) | 3 | Agent Venom | Teammates | 2 |
 | 📌 | Wolverine (X-23) | 4 | Agent Venom, Red Hulk | Teammates | 3 |
+| 📌 | Wolverine (X-23) | 5 | | | 3 |
 | 📌 | Yellowjacket | 4 | Superior Iron Man | Idol | 3 |
 | 📌 | Yellowjacket | 3 | Ant-Man | Nemesis | 2 |
 | 📌 | Yellowjacket | 4 | | | 3 |
