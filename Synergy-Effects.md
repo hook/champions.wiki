@@ -4,6 +4,9 @@
 | Avengers | 3 | | | 25 |
 | Avengers Tryout | | Spider-Man (Stark Enhanced) | +{}% Ability Accuracy while the A.I. is active | 15 |
 | Avengers Tryout | | Vulture | +{}% Incinerate Damage | 40 |
+| Contest Nodes | | Spider-Man (Stark-Enhanced) | Stun, Shock, and Ensnare Debuffs last +{}% longer | 30% |
+| Contest Nodes | | Ms. Marvel (Kamala Khan) | Fury Buffs gain +{}% Potency | 30% |
+| Contest Nodes | | Spider-Man (Miles Morales) | Begin the fight with 2 additional Spider-Sense charges | |
 | Cosmic Supremacy | 1 | Cosmic | Gain +{} duration for all Fury, Precision and Armor Up buffs. | 20% |
 | Cosmic Supremacy | 2 | | | 25% |
 | Cosmic Supremacy | 3 | | | 25% |
