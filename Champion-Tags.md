@@ -81,5 +81,24 @@
 | Spider-Gwen | `#Defensive: Utility` `#Hero` |
 | Spider-Man (Classic) | `#Defensive: Utility` `#Hero` `#New Avengers` `#Civil War - Iron Man` |
 | Spider-Man (Miles Morales) | `#Control: Denial` `#Hero` `#New Avengers` `#Champions` |
-| Spider-Man (Stark-Enhanced | `#Defensive: Utility` `#Hero` `#Metal` `#Avengers` |
+| Spider-Man (Stark-Enhanced) | `#Defensive: Utility` `#Hero` `#Metal` `#Avengers` |
 | Spider-Man (Symbiote) | `#Defensive: Utility` `#Hero` `#Symbiote` |
+| Star-Lord | `#Offensive: Damage Over Time` `#Hero` `#Guardians of the Galaxy` |
+| Storm | `#Offensive: Burst` `#Hero` `#X-Men` `#X-Force` |
+| Superior Iron Man | `#Defensive: Guard` `#Hero` `#Illuminati` |
+| The Hood | `#Control: Counter` `#Villain` |
+| Thor | `#Offensive: Burst` `#Hero` `#Avengers` `#Chronos Corps` |
+| Thor (Jane Foster) | `#Offensive: Burst` `#Hero` `#New Avengers` |
+| Ultron | `#Defensive: Utility` `#Villain` `#Metal` `#Robot` `#Villain of the Contest` |
+| Unstoppable Colossus | `#Defensive: Utility` `#Villain` `#Metal` `#X-Men` |
+| Venom | `#Defensive: Tank` `#Villain` `#Symbiote` `#Chronos Corps` |
+| Venompool | `#Control: Counter` `#Villain` `#Symbiote` |
+| Vision | `#Control: Denial` `#Hero` `#Metal` `#Robot` `#Avengers` |
+| Vision (Age of Ultron) | `#Control: Denial` `#Hero` `#Metal` `#Robot` `#Avengers` `#Civil War - Iron Man` |
+| Vulture | `#Control: Counter` `#Villain` `#Metal` |
+| War Machine | `#Offensive: Damage Over Time` `#Hero` `#Metal` `#Civil War - Iron Man` |
+| Winter Soldier | `#Offensive: Raw Damage` `#Mercenary` `#Metal` `#Civil War - Cpt. America` |
+| Wolverine | `#Defensive: Utility` `#Hero` `#Metal` `#X-Men` `#New Avengers` `#X-Force` |
+| Wolverine (X-23) | `#Offensive: Damage Over Time` `#Hero` `#Metal` `#Thunderbolts` `#X-Force` |
+| Yellowjacket | `#Control: Denial` `#Villain` `#Metal` `#Villain of the Contest` |
+| Yondu | `#Defensive: Utility` `#Mercenary` |
