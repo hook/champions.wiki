@@ -77,6 +77,7 @@
 | ✅ | Black Bolt | 4 | | | 2 |
 | ✅ | Black Bolt | 3 | Hulk | Rivals | 2 |
 | ✅ | Black Bolt | 4 | | | 3 |
+|    | Black Bolt | 2 | Karnak, Medusa | Family | 1 |
 | 📌 | Black Panther | 3 | Deadpool | Enemies | 2 |
 | 📌 | Black Panther | 4 | | | 3 |
 | 📌 | Black Panther | 5 | | | 3 |
@@ -90,13 +91,16 @@
 | 📌 | Black Panther (Civil War) | 3 | Vision (Age of Ultron), Black Widow | Friends | 2 |
 | 📌 | Black Panther (Civil War) | 4 | | | 3 |
 | 📌 | Black Panther (Civil War) | 5 | | | 3 |
+|  | Black Panther (Civil War) | 2 | Winter Soldier, Killmonger | Nemesis | 1 |
 | 📌 | Black Panther (Civil War) | 3 | Winter Soldier | Nemesis | 2 |
 | 📌 | Black Panther (Civil War) | 4 | | | 3 |
 | 📌 | Black Panther (Civil War) | 5 | | | 3 |
-| 📌 | Black Panther (Civil War) | 3 | Ant-Man | Rivals | 2 |
+|  | Black Panther (Civil War) | 2 | Ant-Man | Rivals | 1 |
+| 📌 | Black Panther (Civil War) | 3 | | | 2 |
 | 📌 | Black Panther (Civil War) | 4 | | | 3 |
 | 📌 | Black Panther (Civil War) | 5 | | | 3 |
-| 📌 | Black Panther (Civil War) | 3 | Hawkeye, Black Panther | Skill Domination | 2 |
+|  | Black Panther (Civil War) | 2 | Hawkeye, Black Panther | Skill Domination | 1 |
+| 📌 | Black Panther (Civil War) | 3 | | | 2 |
 | 📌 | Black Panther (Civil War) | 4 | | | 3 |
 | 📌 | Black Panther (Civil War) | 5 | | | 3 |
 | 📌 | Black Widow | 2 | Captain Marvel, Ms. Marvel | Friends | 1 |
