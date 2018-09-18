@@ -113,6 +113,8 @@
 | 📌 | Black Widow | 4 | | | 3 |
 | 📌 | Black Widow | 3 | Hulk, Hulkbuster | Avengers | 2 |
 | 📌 | Black Widow | 4 | | | 3 |
+|    | Blade | 3 | Mephisto, Dormammu | Demon Hunter | - |
+|    | Blade | 3 | Ghost Rider | Spirit of Justice | - |
 | 📌 | Cable | 3 | Cyclops (New Xavier School), Cyclops (Blue Team) | Family | 2 |
 | 📌 | Cable | 4 | | | 3 |
 | 📌 | Cable | 5 | | | 3 | 
@@ -243,6 +245,8 @@
 | 📌 | Deadpool (X-Force) | 4 | | | 3 |
 | 📌 | Deadpool (X-Force) | 3 | Deadpool | Rivals | 2 |
 | 📌 | Deadpool (X-Force) | 4 | | | 3 |
+|    | Doctor Octopus | 3 | Electro | Particle Physics | - |
+|    | Doctor Octopus | 3 | Ant Man | Biochemistry | - |
 | 📌 | Doctor Strange | 3 | Thor, Wolverine (X-23) | Friends | 2 |
 | 📌 | Doctor Strange | 4 | | | 3 |
 | 📌 | Doctor Strange | 3 | Spider-Man (Classic) | Friends | 2 |
@@ -309,13 +313,16 @@
 | 📌 | Gambit | 4 | Magneto | Enemies | 3 |
 | 📌 | Gambit | 3 | Nightcrawler, Beast | Teammates | 2 |
 | 📌 | Gambit | 4 | | | 3 |
-| 📌 | Gamora | 3 | Star-Lord | Friends | 2 |
+|  | Gamora | 2 | Star-Lord | Friends | 1 |
+| 📌 | Gamora | 3 | | | 2 |
 | 📌 | Gamora | 4 | Star-Lord, She-Hulk | | 3 |
 | 📌 | Gamora | 3 | Agent Venom | Teammates | 2 |
 | 📌 | Gamora | 4 | | | 3 |
 | 📌 | Gamora | 3 | Drax | Rivals | 2 |
 | 📌 | Gamora | 4 | | | 3 |
-| 📌 | Ghost Rider | 3 | Wolverine (X-23), Deadpool, Elektra | Teammates | 2 |
+| 📌 | Ghost Rider | 3 | Deadpool, Elektra | Teammates | 2 |
+| 📌 | Ghost Rider | 4 | | | 3 |
+| 📌 | Ghost Rider | 3 | Wolverine (X-23) | Teammates | 2 |
 | 📌 | Ghost Rider | 4 | | | 3 |
 | 📌 | Ghost Rider | 4 | Punisher | Rivals | 3 |
 | 📌 | Green Goblin | 3 | Spider-Man (Classic), Spider-Man (Symbiote), Spider-Man (Miles Morales), Spider-Man (Stark Enhanced) | Seething Hatred | |
@@ -327,14 +334,18 @@
 | 📌 | Groot | 4 | | | 3 |
 | 📌 | Groot | 5 | | | 3 |
 | 📌 | Groot | 3 | Drax | Teammates | 1 |
-| 📌 | Groot | 4 | Drax, Gamora | | 2 |
+| 📌 | Groot | 4 | | | 2 |
+| 📌 | Groot | 5 | | | 3 |
+| 📌 | Groot | 4 | Gamora | | 2 |
 | 📌 | Groot | 5 | | | 3 |
 | 📌 | Guillotine | 4 | Black Panther | Friends | 3 |
 | 📌 | Guillotine | 5 | | | 3 |
-| 📌 | Guillotine | 3 | Venom | Nemesis | 2 |
+| 📌 | Guillotine | 2 | Venom | Nemesis | 1 |
+| 📌 | Guillotine | 3 | | | 2 |
 | 📌 | Guillotine | 4 | | | 3 |
 | 📌 | Guillotine | 5 | | | 3 |
-| 📌 | Guillotine | 3 | Captain America (WWII) | Teammates | 2 |
+| 📌 | Guillotine | 2 | Captain America (WWII) | Teammates | 1 |
+| 📌 | Guillotine | 3 | | | 2 |
 | 📌 | Guillotine | 4 | | | 3 |
 | 📌 | Guillotine | 5 | | | 3 |
 | 📌 | Guillotine | 3 | Magik | Rivals | 2 |
@@ -348,8 +359,11 @@
 | 📌 | Gwenpool | 3 | | | 3 |
 | 📌 | Hawkeye | 3 | Iron Man, Moon Knight | Friends | 2 |
 | 📌 | Hawkeye | 4 | Hulk, Iron Man, Moon Knight | | 3 |
-| 📌 | Hawkeye | 3 | Scarlet Witch | Romance | 2 |
+| 📌 | Hawkeye | 2 | Scarlet Witch | Romance | 1 |
+| 📌 | Hawkeye | 3 | | | 2 |
 | 📌 | Hawkeye | 4 | | | 3 |
+| | Hela | 3 | Angela | Queen of Hel | - |
+| | Hela | 3 | Mephisto, Dormammu | Hell Lords | - |
 | 📌 | Howard the Duck | 3 | She-Hulk, Rocket Raccoon | Friends | 2 |
 | 📌 | Howard the Duck | 4 | | | 3 |
 | 📌 | Howard the Duck | 4 | Ms. Marvel (Kamala Khan) | Teammates | 3 |
@@ -357,7 +371,8 @@
 | 📌 | Hulk | 4 | | | 3 |
 | 📌 | Hulk | 3 | Abomination | Enemies | 2 |
 | 📌 | Hulk | 4 | | | 3 |
-| 📌 | Hulk | 3 | Thor | Rivals | 2 |
+| 📌 | Hulk | 2 | Thor | Rivals | 1 |
+| 📌 | Hulk | 3 | | | 2 |
 | 📌 | Hulk | 4 | | | 3 |
 | 📌 | Hulkbuster | 4 | Ultron | Enemies | 3 |
 | 📌 | Hulkbuster | 5 | | | 3 |
