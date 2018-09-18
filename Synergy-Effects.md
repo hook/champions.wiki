@@ -13,6 +13,8 @@
 | Crime Bosses | 2 | Villains | Villain champions gain +{} Armor and Critical Rating | 50 |
 | Crime Bosses | 3 | | | 75 |
 | Dark Empowerment | 3 | Villains (Non-Robot) | Non-Robot Villain champions have a 20% chance to Revive at 10% Health when receiving a knock out blow | |
+| Demon Hunter | | Blade | Danger Sense bonuses expand to include all Mystic champions. Does not ignore immunities | - |
+| Demon Hunter | | Mephisto, Dormammu | Opponents Energy Resistance reduced by {}% | 30 |
 | Enemies | 2 | All | Gain +{} Critical Rating | 115 |
 | Enemies | 3 | | | 155 |
 | Family | 1 | All | Gain +{}% Health | 4 |
@@ -53,6 +55,8 @@
 | S.H.I.E.L.D Clearance | 3 | Quake, Black Widow | Gain +{}% Ability Accuracy, Duration, and Potency | 15 |
 | Shared Genetic Memory | | Venom, Carnage | Gain +{} to their maximum number of Genetic Memory or Hyper Mutation Buffs | 1 |
 | Skill Domination | 2 | Skill | Deal +{}% Bleed Damage | 20 |
+| Spirit of Justice | | Blade | Danger Sense bonuses expand to include all Villain champions. Does not ignore immunities | - |
+| Spirit of Justice | | Ghost Rider | +{}% Change to place a judgement | 50 |
 | Split Personality | | Green Goblin | Super Bomb Ability Accuracy +{}% | 20 |
 | Split Personality | | Iron Patriot | Arc Overload Potency +{}% | 20 |
 | Teammates | 1 | All | Gain {}% Perfect Block Chance | 3 |
@@ -60,3 +64,4 @@
 | Teammates | 3 | | | 5 |
 | Thunderbolts | 1 | All | Take {}% less Special Damage | 5 |
 | Thunderbolts | 2 | | | 10 |
+
